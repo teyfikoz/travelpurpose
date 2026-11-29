@@ -1,6 +1,6 @@
 """Tests for travelpurpose classifier."""
 import pytest
-from travelpurpose import TravelPurpose, CityResult
+from travelpurpose import TravelPurpose
 
 
 @pytest.fixture(scope="module")

@@ -1,0 +1,88 @@
+"""Tests for travelpurpose classifier."""
+import pytest
+from travelpurpose import TravelPurpose, CityResult
+
+
+@pytest.fixture(scope="module")
+def tp():
+    return TravelPurpose()
+
+
+def test_total_cities(tp):
+    assert len(tp) >= 400
+
+
+def test_classify_known(tp):
+    r = tp.classify("Istanbul")
+    assert r.is_known
+    assert r.city == "Istanbul"
+    assert r.country == "Turkey"
+    assert len(r.tags) >= 1
+    assert r.primary_tag in r.tags
+
+
+def test_classify_unknown(tp):
+    r = tp.classify("Atlantis")
+    assert not r.is_known
+    assert r.primary_tag == "BUSINESS"
+
+
+def test_case_insensitive(tp):
+    r1 = tp.classify("istanbul")
+    r2 = tp.classify("ISTANBUL")
+    assert r1.city == r2.city
+
+
+def test_search_leisure(tp):
+    results = tp.search("LEISURE")
+    assert len(results) > 50
+    for r in results:
+        assert "LEISURE" in r.tags
+
+
+def test_search_medical(tp):
+    results = tp.search("MEDICAL")
+    assert len(results) >= 1
+    for r in results:
+        assert "MEDICAL" in r.tags
+
+
+def test_search_region(tp):
+    europe = tp.search_by_region("Europe")
+    assert len(europe) > 100
+    for r in europe:
+        assert "Europe" in r.region
+
+
+def test_stats(tp):
+    s = tp.stats()
+    assert s["total_cities"] >= 400
+    assert "BUSINESS" in s["tags"]
+    assert "LEISURE" in s["tags"]
+    assert "Europe" in s["regions"]
+
+
+def test_to_dict(tp):
+    r = tp.classify("Paris")
+    if r.is_known:
+        d = r.to_dict()
+        assert "city" in d
+        assert "primary_tag" in d
+        assert "tags" in d
+
+
+def test_all_tags(tp):
+    tags = tp.all_tags()
+    assert "BUSINESS" in tags
+    assert "LEISURE" in tags
+
+
+def test_boolean_helpers(tp):
+    cities = tp.search("BUSINESS")
+    for c in cities[:5]:
+        assert c.is_business()
+
+
+def test_repr(tp):
+    assert "TravelPurpose" in repr(tp)
+    assert str(len(tp)) in repr(tp)

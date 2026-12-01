@@ -1,19 +1,40 @@
 """
-travelpurpose — City travel purpose classification.
+TravelPurpose - City Travel Purpose Classification Library
 
-Classify any city as BUSINESS, LEISURE, SECONDHOME, MEDICAL, RELIGIOUS,
-CRUISE, or SEAMAN based on a curated dataset of 417 destinations
-across 5 global regions.
+A production-grade Python library for classifying world cities by travel purpose
+using multi-source data from public travel platforms and knowledge bases.
 
-Usage:
-    from travelpurpose import TravelPurpose
-    tp = TravelPurpose()
-    result = tp.classify("Istanbul")
-    print(result.primary_tag)   # MEDICAL
-    print(result.tags)          # ['MEDICAL', 'BUSINESS', 'LEISURE']
+v2.0 NEW FEATURES:
+- Explainability (explain=True): Understand WHY predictions are made
+- Temporal/seasonal awareness: Purpose changes with seasons
+- City fingerprints: Unique purpose signatures for each city
+- Confidence decomposition: See what contributes to confidence
+- Synthetic city generator: Privacy-safe data generation
 """
-from .classifier import TravelPurpose
-from .models import CityResult, Tag
 
-__version__ = "1.0.0"
-__all__ = ["TravelPurpose", "CityResult", "Tag"]
+__version__ = "2.4.1"
+__author__ = "Travel Purpose Contributors"
+
+from travelpurpose.classifier import load, predict_purpose, search, tags
+
+# v2.0 NEW: Explainability and analytics modules
+from travelpurpose.explainability import ExplainabilityEngine
+from travelpurpose.fingerprint import CityFingerprint
+from travelpurpose.synthetic.engine import SyntheticCityConfig, SyntheticCityEngine
+from travelpurpose.temporal import TemporalEngine
+
+__all__ = [
+    # Core API
+    "predict_purpose",
+    "tags",
+    "search",
+    "load",
+    # v2.0 NEW: Advanced features
+    "ExplainabilityEngine",
+    "TemporalEngine",
+    "CityFingerprint",
+    "SyntheticCityEngine",
+    "SyntheticCityConfig",
+    # Meta
+    "__version__",
+]

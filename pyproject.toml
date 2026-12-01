@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "travelpurpose"
-version = "1.0.0"
+version = "2.4.1"
 description = "City travel purpose classification — BUSINESS, LEISURE, MEDICAL, CRUISE and more for 400+ destinations worldwide"
 authors = [{name = "teyfikoz", email = "teyfikoz@yahoo.com"}]
 license = {text = "MIT"}

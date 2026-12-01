@@ -6,7 +6,24 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "TRANSIT"
+      "TRANSIT",
+      "VFR",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "MEGA_AIR_HUB",
+      "MUSEUMS",
+      "UNIVERSITY_CITY",
+      "THEATRE_SCENE",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "STUDENT",
+      "BLEISURE",
+      "LUXURY"
     ]
   },
   {
@@ -16,7 +33,26 @@
     "tags": [
       "LEISURE",
       "CULTURAL",
-      "BUSINESS"
+      "BUSINESS",
+      "VFR",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "UNESCO_SITE",
+      "FOOD_CAPITAL",
+      "LUXURY_RESORT",
+      "ROMANTIC",
+      "MUSEUMS",
+      "ARCHITECTURE",
+      "FASHION",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "LUXURY",
+      "GROUP_TOUR",
+      "BLEISURE"
     ]
   },
   {
@@ -26,7 +62,23 @@
     "tags": [
       "CULTURAL",
       "BUSINESS",
-      "LEISURE"
+      "LEISURE",
+      "VFR",
+      "NIGHTLIFE",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "STARTUP_HUB",
+      "ART_GALLERIES",
+      "MUSIC_SCENE",
+      "DIASPORA_HUB",
+      "OLD_TOWN"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "DIGITAL_NOMAD",
+      "STUDENT"
     ]
   },
   {
@@ -36,7 +88,21 @@
     "tags": [
       "CULTURAL",
       "LEISURE",
-      "RELIGIOUS"
+      "RELIGIOUS",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "UNESCO_SITE",
+      "HISTORICAL_RUINS",
+      "FOOD_CAPITAL",
+      "PILGRIMAGE",
+      "MUSEUMS"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "PILGRIMAGE",
+      "LUXURY"
     ]
   },
   {
@@ -56,7 +122,24 @@
     "tags": [
       "LEISURE",
       "CULTURAL",
-      "BUSINESS"
+      "BUSINESS",
+      "NIGHTLIFE",
+      "GASTRONOMY",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "BEACH_RESORT",
+      "ARCHITECTURE",
+      "FOOD_CAPITAL",
+      "PARTY_DESTINATION",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR",
+      "STUDENT",
+      "EXPAT",
+      "BACKPACKER"
     ]
   },
   {
@@ -66,7 +149,21 @@
     "tags": [
       "BUSINESS",
       "LEISURE",
-      "CULTURAL"
+      "CULTURAL",
+      "VFR",
+      "NIGHTLIFE"
+    ],
+    "subcategories": [
+      "MEGA_AIR_HUB",
+      "FINANCE_HUB",
+      "MUSIC_SCENE",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "DIGITAL_NOMAD",
+      "BLEISURE"
     ]
   },
   {
@@ -86,7 +183,20 @@
     "tags": [
       "CULTURAL",
       "BUSINESS",
-      "LEISURE"
+      "LEISURE",
+      "VFR",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "DIPLOMATIC_HUB",
+      "PERFORMING_ARTS",
+      "FOOD_CAPITAL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "GROUP_TOUR"
     ]
   },
   {
@@ -96,7 +206,22 @@
     "tags": [
       "CULTURAL",
       "LEISURE",
-      "BUSINESS"
+      "BUSINESS",
+      "NIGHTLIFE",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "OLD_TOWN",
+      "BEER_TOURISM",
+      "UNIVERSITY_CITY",
+      "PARTY_DESTINATION",
+      "ARCHITECTURE"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "STUDENT",
+      "GROUP_TOUR",
+      "SOLO"
     ]
   },
   {
@@ -116,7 +241,22 @@
     "tags": [
       "LEISURE",
       "CULTURAL",
-      "BUSINESS"
+      "BUSINESS",
+      "NIGHTLIFE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "THERMAL_SPA",
+      "OLD_TOWN",
+      "FOOD_CAPITAL",
+      "MEDICAL_TOURISM",
+      "PARTY_DESTINATION"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "MEDICAL_TRAVELER",
+      "SOLO",
+      "BACKPACKER"
     ]
   },
   {
@@ -126,7 +266,18 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "LEISURE"
+      "LEISURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "STARTUP_HUB",
+      "DESIGN_HUB",
+      "FOOD_CAPITAL"
+    ],
+    "traveler_profiles": [
+      "BLEISURE",
+      "DIGITAL_NOMAD",
+      "EXPAT"
     ]
   },
   {
@@ -196,7 +347,18 @@
     "tags": [
       "LEISURE",
       "CULTURAL",
-      "ADVENTURE"
+      "ADVENTURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "WINE_REGION",
+      "OLD_TOWN",
+      "FOOD_CAPITAL"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR",
+      "BACKPACKER"
     ]
   },
   {
@@ -206,7 +368,19 @@
     "tags": [
       "CULTURAL",
       "LEISURE",
-      "TRANSIT"
+      "TRANSIT",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "UNESCO_SITE",
+      "HISTORICAL_RUINS",
+      "FOOD_CAPITAL",
+      "PORT_OF_CALL"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "CRUISE",
+      "SOLO"
     ]
   },
   {
@@ -226,7 +400,18 @@
     "tags": [
       "CULTURAL",
       "LEISURE",
-      "BUSINESS"
+      "BUSINESS",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "UNIVERSITY_CITY",
+      "OLD_TOWN",
+      "PERFORMING_ARTS"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "GROUP_TOUR",
+      "SOLO"
     ]
   },
   {
@@ -266,7 +451,19 @@
     "tags": [
       "BUSINESS",
       "TRANSIT",
-      "CULTURAL"
+      "CULTURAL",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "MEGA_AIR_HUB",
+      "MICE",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "BLEISURE",
+      "EXPAT"
     ]
   },
   {
@@ -276,7 +473,21 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "LEISURE"
+      "LEISURE",
+      "VFR",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "MICE",
+      "FOOD_CAPITAL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "BLEISURE",
+      "GROUP_TOUR"
     ]
   },
   {
@@ -286,7 +497,18 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "TRANSIT"
+      "TRANSIT",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "PORT_OF_CALL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "CRUISE"
     ]
   },
   {
@@ -296,7 +518,17 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "LEISURE"
+      "LEISURE",
+      "VFR"
+    ],
+    "subcategories": [
+      "DIASPORA_HUB",
+      "MICE"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "GROUP_TOUR"
     ]
   },
   {
@@ -306,7 +538,19 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "LEISURE"
+      "LEISURE",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "MICE",
+      "FASHION",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "BLEISURE"
     ]
   },
   {
@@ -316,7 +560,17 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "LEISURE"
+      "LEISURE",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "BLEISURE"
     ]
   },
   {
@@ -346,7 +600,19 @@
     "tags": [
       "CULTURAL",
       "LEISURE",
-      "ADVENTURE"
+      "ADVENTURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "UNESCO_SITE",
+      "ART_GALLERIES",
+      "FOOD_CAPITAL",
+      "ARCHITECTURE"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "LUXURY"
     ]
   },
   {
@@ -386,7 +652,26 @@
     "tags": [
       "CULTURAL",
       "BUSINESS",
-      "TRANSIT"
+      "TRANSIT",
+      "MEDICAL",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "UNESCO_SITE",
+      "FOOD_CAPITAL",
+      "MEGA_AIR_HUB",
+      "OLD_TOWN",
+      "HAIR_TRANSPLANT",
+      "MEDICAL_TOURISM",
+      "MICE",
+      "SHOPPING_DESTINATION"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "MEDICAL_TRAVELER",
+      "BLEISURE",
+      "VFR",
+      "SOLO"
     ]
   },
   {
@@ -417,6 +702,16 @@
       "LEISURE",
       "ADVENTURE",
       "CULTURAL"
+    ],
+    "subcategories": [
+      "BEACH_RESORT",
+      "ALL_INCLUSIVE",
+      "HISTORICAL_RUINS"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "VFR",
+      "SOLO"
     ]
   },
   {
@@ -446,7 +741,19 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "TRANSIT"
+      "TRANSIT",
+      "VFR"
+    ],
+    "subcategories": [
+      "DIPLOMATIC_HUB",
+      "MICE",
+      "FOOD_CAPITAL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "BLEISURE"
     ]
   },
   {
@@ -476,7 +783,17 @@
     "tags": [
       "BUSINESS",
       "TRANSIT",
-      "CULTURAL"
+      "CULTURAL",
+      "VFR"
+    ],
+    "subcategories": [
+      "PORT_OF_CALL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "CRUISE"
     ]
   },
   {
@@ -496,7 +813,20 @@
     "tags": [
       "BUSINESS",
       "MEDICAL",
-      "LEISURE"
+      "LEISURE",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "LUXURY_RESORT",
+      "MEDICAL_TOURISM",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "LUXURY",
+      "MEDICAL_TRAVELER"
     ]
   },
   {
@@ -527,6 +857,17 @@
       "ADVENTURE",
       "LEISURE",
       "SPORTS"
+    ],
+    "subcategories": [
+      "EXTREME_SPORTS",
+      "SKIING",
+      "TREKKING",
+      "GLACIER"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR",
+      "BACKPACKER"
     ]
   },
   {
@@ -576,7 +917,18 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "LEISURE"
+      "LEISURE",
+      "GASTRONOMY",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "FOOD_CAPITAL",
+      "WINE_REGION",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "GROUP_TOUR"
     ]
   },
   {
@@ -586,7 +938,19 @@
     "tags": [
       "LEISURE",
       "BUSINESS",
-      "CULTURAL"
+      "CULTURAL",
+      "VFR",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "PORT_OF_CALL",
+      "DIASPORA_HUB",
+      "FOOD_CAPITAL"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "CRUISE"
     ]
   },
   {
@@ -596,7 +960,17 @@
     "tags": [
       "LEISURE",
       "CULTURAL",
-      "ADVENTURE"
+      "ADVENTURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "WINE_REGION",
+      "UNESCO_SITE",
+      "FOOD_CAPITAL"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "LUXURY"
     ]
   },
   {
@@ -606,7 +980,19 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "LEISURE"
+      "LEISURE",
+      "VFR",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "DIPLOMATIC_HUB",
+      "UNIVERSITY_CITY",
+      "OLD_TOWN"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "VFR",
+      "EXPAT"
     ]
   },
   {
@@ -616,7 +1002,19 @@
     "tags": [
       "ADVENTURE",
       "LEISURE",
-      "CULTURAL"
+      "CULTURAL",
+      "NATURE"
+    ],
+    "subcategories": [
+      "NATIONAL_PARK",
+      "VOLCANIC_LANDSCAPE",
+      "NORTHERN_LIGHTS",
+      "ECO_TOURISM"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR",
+      "BACKPACKER"
     ]
   },
   {
@@ -626,7 +1024,18 @@
     "tags": [
       "CULTURAL",
       "LEISURE",
-      "BUSINESS"
+      "BUSINESS",
+      "NIGHTLIFE"
+    ],
+    "subcategories": [
+      "OLD_TOWN",
+      "STARTUP_HUB",
+      "PARTY_DESTINATION"
+    ],
+    "traveler_profiles": [
+      "DIGITAL_NOMAD",
+      "EXPAT",
+      "SOLO"
     ]
   },
   {
@@ -656,7 +1065,18 @@
     "tags": [
       "CULTURAL",
       "LEISURE",
-      "BUSINESS"
+      "BUSINESS",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "UNESCO_SITE",
+      "OLD_TOWN",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "GROUP_TOUR",
+      "BACKPACKER"
     ]
   },
   {
@@ -1076,7 +1496,17 @@
     "tags": [
       "LEISURE",
       "SPORTS",
-      "ADVENTURE"
+      "ADVENTURE",
+      "NIGHTLIFE"
+    ],
+    "subcategories": [
+      "PARTY_DESTINATION",
+      "BEACH_RESORT",
+      "CLUB_SCENE"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR"
     ]
   },
   {
@@ -1126,7 +1556,22 @@
     "tags": [
       "CULTURAL",
       "BUSINESS",
-      "TRANSIT"
+      "TRANSIT",
+      "GASTRONOMY",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "FOOD_CAPITAL",
+      "TECHNOLOGY_HUB",
+      "ANIME_CULTURE",
+      "UNIVERSITY_CITY",
+      "MEGA_AIR_HUB"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "STUDENT",
+      "BLEISURE"
     ]
   },
   {
@@ -1136,7 +1581,18 @@
     "tags": [
       "CULTURAL",
       "LEISURE",
-      "BUSINESS"
+      "BUSINESS",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "FOOD_CAPITAL",
+      "OLD_TOWN",
+      "SHOPPING_DESTINATION"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "BACKPACKER"
     ]
   },
   {
@@ -1146,7 +1602,18 @@
     "tags": [
       "CULTURAL",
       "RELIGIOUS",
-      "LEISURE"
+      "LEISURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "UNESCO_SITE",
+      "TEMPLE_CIRCUIT",
+      "OLD_TOWN",
+      "FOOD_CAPITAL"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR"
     ]
   },
   {
@@ -1186,7 +1653,22 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "TRANSIT"
+      "TRANSIT",
+      "GASTRONOMY",
+      "MEDICAL"
+    ],
+    "subcategories": [
+      "STARTUP_HUB",
+      "FOOD_CAPITAL",
+      "MUSIC_SCENE",
+      "MEDICAL_TOURISM",
+      "SHOPPING_DESTINATION"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "STUDENT",
+      "MEDICAL_TRAVELER",
+      "BLEISURE"
     ]
   },
   {
@@ -1296,7 +1778,19 @@
     "tags": [
       "BUSINESS",
       "TRANSIT",
-      "LEISURE"
+      "LEISURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "MEGA_AIR_HUB",
+      "FOOD_CAPITAL",
+      "SHOPPING_DESTINATION"
+    ],
+    "traveler_profiles": [
+      "BLEISURE",
+      "EXPAT",
+      "LUXURY"
     ]
   },
   {
@@ -1306,7 +1800,18 @@
     "tags": [
       "LEISURE",
       "CULTURAL",
-      "BUSINESS"
+      "BUSINESS",
+      "NIGHTLIFE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "CASINO",
+      "FOOD_CAPITAL",
+      "PORT_OF_CALL"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "LUXURY"
     ]
   },
   {
@@ -1317,6 +1822,20 @@
       "BUSINESS",
       "TRANSIT",
       "MEDICAL"
+    ],
+    "subcategories": [
+      "MEGA_AIR_HUB",
+      "FINANCE_HUB",
+      "MEDICAL_TOURISM",
+      "FOOD_CAPITAL",
+      "STARTUP_HUB",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "EXPAT",
+      "BLEISURE",
+      "STUDENT",
+      "MEDICAL_TRAVELER"
     ]
   },
   {
@@ -1326,7 +1845,21 @@
     "tags": [
       "LEISURE",
       "CULTURAL",
-      "MEDICAL"
+      "MEDICAL",
+      "NIGHTLIFE"
+    ],
+    "subcategories": [
+      "MEDICAL_TOURISM",
+      "FOOD_CAPITAL",
+      "MEGA_AIR_HUB",
+      "BACKPACKING",
+      "PARTY_DESTINATION"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "MEDICAL_TRAVELER",
+      "GROUP_TOUR",
+      "SOLO"
     ]
   },
   {
@@ -1346,7 +1879,18 @@
     "tags": [
       "LEISURE",
       "ADVENTURE",
-      "SPORTS"
+      "SPORTS",
+      "NIGHTLIFE"
+    ],
+    "subcategories": [
+      "BEACH_RESORT",
+      "DIVING",
+      "PARTY_DESTINATION"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "BACKPACKER"
     ]
   },
   {
@@ -1366,7 +1910,19 @@
     "tags": [
       "BUSINESS",
       "TRANSIT",
-      "CULTURAL"
+      "CULTURAL",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "MEGA_AIR_HUB",
+      "FOOD_CAPITAL",
+      "SHOPPING_DESTINATION",
+      "MEDICAL_TOURISM"
+    ],
+    "traveler_profiles": [
+      "BLEISURE",
+      "MEDICAL_TRAVELER",
+      "EXPAT"
     ]
   },
   {
@@ -1376,7 +1932,17 @@
     "tags": [
       "LEISURE",
       "CULTURAL",
-      "MEDICAL"
+      "MEDICAL",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "MEDICAL_TOURISM",
+      "FOOD_CAPITAL",
+      "OLD_TOWN"
+    ],
+    "traveler_profiles": [
+      "MEDICAL_TRAVELER",
+      "EXPAT"
     ]
   },
   {
@@ -1406,7 +1972,22 @@
     "tags": [
       "LEISURE",
       "CULTURAL",
-      "ADVENTURE"
+      "ADVENTURE",
+      "GASTRONOMY",
+      "NATURE"
+    ],
+    "subcategories": [
+      "BEACH_RESORT",
+      "SPIRITUAL_RETREAT",
+      "FOOD_CAPITAL",
+      "DIVING",
+      "BACKPACKING"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "SOLO",
+      "DIGITAL_NOMAD",
+      "GROUP_TOUR"
     ]
   },
   {
@@ -1587,6 +2168,17 @@
       "ADVENTURE",
       "CULTURAL",
       "RELIGIOUS"
+    ],
+    "subcategories": [
+      "TREKKING",
+      "PILGRIMAGE",
+      "BACKPACKING"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "SOLO",
+      "PILGRIMAGE",
+      "GROUP_TOUR"
     ]
   },
   {
@@ -1646,7 +2238,18 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "TRANSIT"
+      "TRANSIT",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "FILM_LOCATION",
+      "PORT_OF_CALL"
+    ],
+    "traveler_profiles": [
+      "BLEISURE",
+      "VFR",
+      "EXPAT"
     ]
   },
   {
@@ -1656,7 +2259,21 @@
     "tags": [
       "CULTURAL",
       "BUSINESS",
-      "TRANSIT"
+      "TRANSIT",
+      "VFR",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "MEGA_AIR_HUB",
+      "HISTORICAL_RUINS",
+      "DIPLOMATIC_HUB",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "VFR",
+      "BLEISURE",
+      "STUDENT"
     ]
   },
   {
@@ -1666,7 +2283,19 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "LEISURE"
+      "LEISURE",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "TECH_HUB",
+      "STARTUP_HUB",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "BLEISURE",
+      "DIGITAL_NOMAD",
+      "STUDENT",
+      "EXPAT"
     ]
   },
   {
@@ -1727,6 +2356,16 @@
       "RELIGIOUS",
       "CULTURAL",
       "LEISURE"
+    ],
+    "subcategories": [
+      "PILGRIMAGE",
+      "TEMPLE_CIRCUIT",
+      "BACKPACKING"
+    ],
+    "traveler_profiles": [
+      "PILGRIMAGE",
+      "BACKPACKER",
+      "SOLO"
     ]
   },
   {
@@ -1756,7 +2395,22 @@
     "tags": [
       "LEISURE",
       "BUSINESS",
-      "TRANSIT"
+      "TRANSIT",
+      "VFR"
+    ],
+    "subcategories": [
+      "LUXURY_RESORT",
+      "MEGA_AIR_HUB",
+      "SHOPPING_DESTINATION",
+      "FINANCE_HUB",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "LUXURY",
+      "BLEISURE",
+      "MEDICAL_TRAVELER"
     ]
   },
   {
@@ -1766,7 +2420,20 @@
     "tags": [
       "BUSINESS",
       "LEISURE",
-      "CULTURAL"
+      "CULTURAL",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "MICE",
+      "LUXURY_RESORT",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "BLEISURE",
+      "LUXURY"
     ]
   },
   {
@@ -1786,7 +2453,19 @@
     "tags": [
       "BUSINESS",
       "TRANSIT",
-      "CULTURAL"
+      "CULTURAL",
+      "VFR"
+    ],
+    "subcategories": [
+      "MEGA_AIR_HUB",
+      "MICE",
+      "FINANCE_HUB",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "BLEISURE"
     ]
   },
   {
@@ -1796,7 +2475,18 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "RELIGIOUS"
+      "RELIGIOUS",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "MICE",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "BLEISURE"
     ]
   },
   {
@@ -1806,7 +2496,18 @@
     "tags": [
       "BUSINESS",
       "RELIGIOUS",
-      "CULTURAL"
+      "CULTURAL",
+      "VFR"
+    ],
+    "subcategories": [
+      "PILGRIMAGE",
+      "PORT_OF_CALL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "PILGRIMAGE"
     ]
   },
   {
@@ -1817,6 +2518,14 @@
       "RELIGIOUS",
       "CULTURAL",
       "TRANSIT"
+    ],
+    "subcategories": [
+      "PILGRIMAGE",
+      "MOSQUE_CIRCUIT"
+    ],
+    "traveler_profiles": [
+      "PILGRIMAGE",
+      "GROUP_TOUR"
     ]
   },
   {
@@ -1827,6 +2536,14 @@
       "RELIGIOUS",
       "CULTURAL",
       "LEISURE"
+    ],
+    "subcategories": [
+      "PILGRIMAGE",
+      "MOSQUE_CIRCUIT"
+    ],
+    "traveler_profiles": [
+      "PILGRIMAGE",
+      "GROUP_TOUR"
     ]
   },
   {
@@ -1836,7 +2553,16 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "LEISURE"
+      "LEISURE",
+      "VFR"
+    ],
+    "subcategories": [
+      "DIASPORA_HUB",
+      "FINANCE_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT"
     ]
   },
   {
@@ -1846,7 +2572,16 @@
     "tags": [
       "BUSINESS",
       "LEISURE",
-      "CULTURAL"
+      "CULTURAL",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT"
     ]
   },
   {
@@ -1856,7 +2591,16 @@
     "tags": [
       "LEISURE",
       "CULTURAL",
-      "ADVENTURE"
+      "ADVENTURE",
+      "VFR"
+    ],
+    "subcategories": [
+      "DIASPORA_HUB",
+      "ECO_TOURISM"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT"
     ]
   },
   {
@@ -1907,6 +2651,18 @@
       "RELIGIOUS",
       "CULTURAL",
       "LEISURE"
+    ],
+    "subcategories": [
+      "PILGRIMAGE",
+      "UNESCO_SITE",
+      "CHURCH_ROUTE",
+      "MOSQUE_CIRCUIT",
+      "JEWISH_HERITAGE"
+    ],
+    "traveler_profiles": [
+      "PILGRIMAGE",
+      "GROUP_TOUR",
+      "SOLO"
     ]
   },
   {
@@ -2036,7 +2792,25 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "TRANSIT"
+      "TRANSIT",
+      "VFR",
+      "GASTRONOMY",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "PERFORMING_ARTS",
+      "MUSEUMS",
+      "FOOD_CAPITAL",
+      "UNIVERSITY_CITY",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "LUXURY",
+      "STUDENT",
+      "BLEISURE"
     ]
   },
   {
@@ -2046,7 +2820,23 @@
     "tags": [
       "LEISURE",
       "BUSINESS",
-      "CULTURAL"
+      "CULTURAL",
+      "VFR",
+      "GASTRONOMY",
+      "NIGHTLIFE"
+    ],
+    "subcategories": [
+      "FILM_LOCATION",
+      "BEACH_RESORT",
+      "FOOD_CAPITAL",
+      "MUSIC_SCENE",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "GROUP_TOUR",
+      "SOLO"
     ]
   },
   {
@@ -2156,7 +2946,21 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "LEISURE"
+      "LEISURE",
+      "EDUCATION",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "TECH_HUB",
+      "STARTUP_HUB",
+      "FOOD_CAPITAL",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "DIGITAL_NOMAD",
+      "BLEISURE",
+      "STUDENT",
+      "EXPAT"
     ]
   },
   {
@@ -2236,7 +3040,18 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "MEDICAL"
+      "MEDICAL",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "UNIVERSITY_CITY",
+      "MEDICAL_TOURISM",
+      "HISTORICAL_RUINS"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "MEDICAL_TRAVELER",
+      "BLEISURE"
     ]
   },
   {
@@ -2256,7 +3071,21 @@
     "tags": [
       "LEISURE",
       "SPORTS",
-      "BUSINESS"
+      "BUSINESS",
+      "NIGHTLIFE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "CASINO",
+      "PARTY_DESTINATION",
+      "MUSIC_SCENE",
+      "LUXURY_RESORT",
+      "FOOD_CAPITAL"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "LUXURY"
     ]
   },
   {
@@ -2266,7 +3095,24 @@
     "tags": [
       "LEISURE",
       "BUSINESS",
-      "CULTURAL"
+      "CULTURAL",
+      "VFR",
+      "NIGHTLIFE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "BEACH_RESORT",
+      "PARTY_DESTINATION",
+      "FOOD_CAPITAL",
+      "PORT_OF_CALL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "LUXURY",
+      "CRUISE",
+      "SOLO"
     ]
   },
   {
@@ -2336,7 +3182,22 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "MEDICAL"
+      "MEDICAL",
+      "VFR",
+      "EDUCATION",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "UNIVERSITY_CITY",
+      "FOOD_CAPITAL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "STUDENT",
+      "BLEISURE"
     ]
   },
   {
@@ -2346,7 +3207,20 @@
     "tags": [
       "CULTURAL",
       "BUSINESS",
-      "LEISURE"
+      "LEISURE",
+      "EDUCATION",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "UNIVERSITY_CITY",
+      "FOOD_CAPITAL",
+      "MUSIC_SCENE",
+      "OLD_TOWN"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "EXPAT",
+      "SOLO"
     ]
   },
   {
@@ -2356,7 +3230,21 @@
     "tags": [
       "LEISURE",
       "BUSINESS",
-      "CULTURAL"
+      "CULTURAL",
+      "EDUCATION",
+      "VFR",
+      "NATURE"
+    ],
+    "subcategories": [
+      "UNIVERSITY_CITY",
+      "ECO_TOURISM",
+      "FOOD_CAPITAL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "EXPAT",
+      "VFR"
     ]
   },
   {
@@ -2416,7 +3304,20 @@
     "tags": [
       "CULTURAL",
       "BUSINESS",
-      "TRANSIT"
+      "TRANSIT",
+      "GASTRONOMY",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "FOOD_CAPITAL",
+      "HISTORICAL_RUINS",
+      "FILM_LOCATION",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "STUDENT",
+      "EXPAT"
     ]
   },
   {
@@ -2556,7 +3457,19 @@
     "tags": [
       "CULTURAL",
       "BUSINESS",
-      "LEISURE"
+      "LEISURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "FOOD_CAPITAL",
+      "PERFORMING_ARTS",
+      "OLD_TOWN",
+      "WINE_REGION"
+    ],
+    "traveler_profiles": [
+      "EXPAT",
+      "GROUP_TOUR",
+      "SOLO"
     ]
   },
   {
@@ -2586,7 +3499,20 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "TRANSIT"
+      "TRANSIT",
+      "VFR",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "FOOD_CAPITAL",
+      "MUSIC_SCENE",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "BLEISURE"
     ]
   },
   {
@@ -2656,7 +3582,18 @@
     "tags": [
       "ADVENTURE",
       "LEISURE",
-      "SPORTS"
+      "SPORTS",
+      "NATURE"
+    ],
+    "subcategories": [
+      "WILDLIFE",
+      "MARINE_RESERVE",
+      "ECO_TOURISM",
+      "DIVING"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR"
     ]
   },
   {
@@ -2906,7 +3843,18 @@
     "tags": [
       "BUSINESS",
       "ADVENTURE",
-      "CULTURAL"
+      "CULTURAL",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "STARTUP_HUB",
+      "SAFARI",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "BLEISURE",
+      "EXPAT",
+      "STUDENT"
     ]
   },
   {
@@ -2936,7 +3884,19 @@
     "tags": [
       "LEISURE",
       "ADVENTURE",
-      "CULTURAL"
+      "CULTURAL",
+      "NATURE"
+    ],
+    "subcategories": [
+      "BEACH_RESORT",
+      "MARINE_RESERVE",
+      "DIVING",
+      "OLD_TOWN"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR",
+      "BACKPACKER"
     ]
   },
   {
@@ -2966,7 +3926,22 @@
     "tags": [
       "LEISURE",
       "ADVENTURE",
-      "CULTURAL"
+      "CULTURAL",
+      "GASTRONOMY",
+      "NATURE",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "BEACH_RESORT",
+      "WINE_REGION",
+      "ECO_TOURISM",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR",
+      "STUDENT",
+      "EXPAT"
     ]
   },
   {
@@ -3027,6 +4002,14 @@
       "BUSINESS",
       "CULTURAL",
       "TRANSIT"
+    ],
+    "subcategories": [
+      "MEGA_AIR_HUB",
+      "DIPLOMATIC_HUB"
+    ],
+    "traveler_profiles": [
+      "BLEISURE",
+      "EXPAT"
     ]
   },
   {
@@ -3036,7 +4019,17 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "LEISURE"
+      "LEISURE",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "BLEISURE"
     ]
   },
   {
@@ -3046,7 +4039,18 @@
     "tags": [
       "LEISURE",
       "CULTURAL",
-      "ADVENTURE"
+      "ADVENTURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "OLD_TOWN",
+      "FOOD_CAPITAL",
+      "LUXURY_RESORT"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "LUXURY"
     ]
   },
   {
@@ -3336,7 +4340,24 @@
     "tags": [
       "LEISURE",
       "BUSINESS",
-      "CULTURAL"
+      "CULTURAL",
+      "VFR",
+      "EDUCATION",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "UNIVERSITY_CITY",
+      "BEACH_RESORT",
+      "FOOD_CAPITAL",
+      "PORT_OF_CALL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "VFR",
+      "EXPAT",
+      "BLEISURE",
+      "CRUISE"
     ]
   },
   {
@@ -3346,7 +4367,22 @@
     "tags": [
       "BUSINESS",
       "CULTURAL",
-      "LEISURE"
+      "LEISURE",
+      "VFR",
+      "EDUCATION",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "UNIVERSITY_CITY",
+      "FOOD_CAPITAL",
+      "MUSIC_SCENE",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "VFR",
+      "EXPAT",
+      "SOLO"
     ]
   },
   {
@@ -3396,7 +4432,19 @@
     "tags": [
       "ADVENTURE",
       "LEISURE",
-      "SPORTS"
+      "SPORTS",
+      "NATURE"
+    ],
+    "subcategories": [
+      "MARINE_RESERVE",
+      "ECO_TOURISM",
+      "NATIONAL_PARK",
+      "DIVING"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "SOLO",
+      "GROUP_TOUR"
     ]
   },
   {
@@ -3467,6 +4515,17 @@
       "ADVENTURE",
       "SPORTS",
       "LEISURE"
+    ],
+    "subcategories": [
+      "SKIING",
+      "TREKKING",
+      "EXTREME_SPORTS",
+      "BACKPACKING"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "SOLO",
+      "GROUP_TOUR"
     ]
   },
   {
@@ -3567,6 +4626,14 @@
       "MEDICAL",
       "BUSINESS",
       "CULTURAL"
+    ],
+    "subcategories": [
+      "MEDICAL_TOURISM",
+      "ONCOLOGY_CENTER",
+      "CARDIAC_SURGERY"
+    ],
+    "traveler_profiles": [
+      "MEDICAL_TRAVELER"
     ]
   },
   {
@@ -3577,6 +4644,14 @@
       "MEDICAL",
       "BUSINESS",
       "CULTURAL"
+    ],
+    "subcategories": [
+      "MEDICAL_TOURISM",
+      "CARDIAC_SURGERY",
+      "ONCOLOGY_CENTER"
+    ],
+    "traveler_profiles": [
+      "MEDICAL_TRAVELER"
     ]
   },
   {
@@ -3636,7 +4711,18 @@
     "tags": [
       "MEDICAL",
       "BUSINESS",
-      "CULTURAL"
+      "CULTURAL",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "DIPLOMATIC_HUB",
+      "UNIVERSITY_CITY",
+      "MEDICAL_TOURISM"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "BLEISURE",
+      "MEDICAL_TRAVELER"
     ]
   },
   {

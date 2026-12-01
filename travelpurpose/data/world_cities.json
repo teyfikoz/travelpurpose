@@ -110,10 +110,25 @@
     "country": "Spain",
     "region": "Europe",
     "tags": [
-      "BUSINESS",
       "CULTURAL",
-      "LEISURE"
-    ]
+      "ARTS",
+      "LEISURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "MUSEUM_QUARTER",
+      "ROYAL_PALACE",
+      "PERFORMING_ARTS",
+      "OLD_TOWN",
+      "DAY_TRIP"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "BACKPACKER",
+      "BLEISURE"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Barcelona",
@@ -171,10 +186,25 @@
     "country": "Belgium",
     "region": "Europe",
     "tags": [
-      "BUSINESS",
       "CULTURAL",
-      "TRANSIT"
-    ]
+      "GASTRONOMY",
+      "LEISURE",
+      "BLEISURE"
+    ],
+    "subcategories": [
+      "OLD_TOWN",
+      "MUSEUM_QUARTER",
+      "FOOD_CAPITAL",
+      "DAY_TRIP",
+      "ARTS_CRAFTS"
+    ],
+    "traveler_profiles": [
+      "BLEISURE",
+      "GROUP_TOUR",
+      "BACKPACKER",
+      "SOLO"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Vienna",
@@ -229,10 +259,25 @@
     "country": "Poland",
     "region": "Europe",
     "tags": [
-      "BUSINESS",
       "CULTURAL",
+      "HISTORICAL",
+      "ARTS",
       "LEISURE"
-    ]
+    ],
+    "subcategories": [
+      "OLD_TOWN",
+      "HISTORICAL_RUINS",
+      "PERFORMING_ARTS",
+      "RIVER_CRUISE",
+      "MUSEUM_QUARTER"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "BACKPACKER",
+      "BLEISURE"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Budapest",
@@ -284,40 +329,100 @@
     "country": "Denmark",
     "region": "Europe",
     "tags": [
-      "BUSINESS",
+      "CULTURAL",
       "LEISURE",
-      "CULTURAL"
-    ]
+      "GASTRONOMY",
+      "DESIGN"
+    ],
+    "subcategories": [
+      "OLD_TOWN",
+      "CANAL_CRUISE",
+      "MUSEUM_QUARTER",
+      "THEME_PARK",
+      "DAY_TRIP"
+    ],
+    "traveler_profiles": [
+      "FAMILY",
+      "GROUP_TOUR",
+      "SOLO",
+      "ROMANTIC"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Oslo",
     "country": "Norway",
     "region": "Europe",
     "tags": [
-      "BUSINESS",
+      "NATURE",
+      "CULTURAL",
       "LEISURE",
-      "ADVENTURE"
-    ]
+      "ECO"
+    ],
+    "subcategories": [
+      "FJORD_CRUISE",
+      "MUSEUM_QUARTER",
+      "NATIONAL_PARK",
+      "ISLAND_HOP",
+      "ECO_TOURISM"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "ADVENTURE",
+      "ROMANTIC"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Helsinki",
     "country": "Finland",
     "region": "Europe",
     "tags": [
-      "BUSINESS",
+      "NATURE",
+      "CULTURAL",
       "LEISURE",
-      "CULTURAL"
-    ]
+      "DESIGN"
+    ],
+    "subcategories": [
+      "ISLAND_HOP",
+      "OLD_TOWN",
+      "DAY_TRIP",
+      "CANAL_CRUISE",
+      "MUSEUM_QUARTER"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR",
+      "ROMANTIC",
+      "BACKPACKER"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Zurich",
     "country": "Switzerland",
     "region": "Europe",
     "tags": [
-      "BUSINESS",
-      "MEDICAL",
-      "LEISURE"
-    ]
+      "NATURE",
+      "LEISURE",
+      "BLEISURE",
+      "LUXURY"
+    ],
+    "subcategories": [
+      "MOUNTAIN_EXCURSION",
+      "DAY_TRIP",
+      "MUSEUM_QUARTER",
+      "OLD_TOWN",
+      "ECO_TOURISM"
+    ],
+    "traveler_profiles": [
+      "BLEISURE",
+      "GROUP_TOUR",
+      "LUXURY",
+      "SOLO"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Geneva",
@@ -334,10 +439,25 @@
     "country": "Portugal",
     "region": "Europe",
     "tags": [
-      "LEISURE",
       "CULTURAL",
-      "BUSINESS"
-    ]
+      "LEISURE",
+      "GASTRONOMY",
+      "ARTS"
+    ],
+    "subcategories": [
+      "RIVER_CRUISE",
+      "PERFORMING_ARTS",
+      "OLD_TOWN",
+      "DAY_TRIP",
+      "UNESCO_SITE"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "SOLO",
+      "GROUP_TOUR",
+      "ROMANTIC"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Porto",
@@ -387,10 +507,25 @@
     "country": "Ireland",
     "region": "Europe",
     "tags": [
+      "CULTURAL",
       "LEISURE",
-      "BUSINESS",
-      "CULTURAL"
-    ]
+      "GASTRONOMY",
+      "HISTORICAL"
+    ],
+    "subcategories": [
+      "DISTILLERY_TOUR",
+      "HISTORICAL_RUINS",
+      "NATIONAL_PARK",
+      "DAY_TRIP",
+      "OLD_TOWN"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "BACKPACKER",
+      "SOLO",
+      "BLEISURE"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Edinburgh",
@@ -577,10 +712,25 @@
     "country": "Italy",
     "region": "Europe",
     "tags": [
-      "BUSINESS",
       "CULTURAL",
-      "LEISURE"
-    ]
+      "ARTS",
+      "BLEISURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "MUSEUM_QUARTER",
+      "ARCHITECTURE",
+      "SPORTS_STADIUM",
+      "DAY_TRIP",
+      "FOOD_CAPITAL"
+    ],
+    "traveler_profiles": [
+      "BUSINESS",
+      "BLEISURE",
+      "GROUP_TOUR",
+      "SOLO"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Venice",
@@ -588,9 +738,24 @@
     "region": "Europe",
     "tags": [
       "CULTURAL",
+      "ARTS",
       "LEISURE",
-      "TRANSIT"
-    ]
+      "ROMANTIC"
+    ],
+    "subcategories": [
+      "CANAL_CRUISE",
+      "HISTORICAL_RUINS",
+      "ARCHITECTURE",
+      "PERFORMING_ARTS",
+      "ISLAND_HOP"
+    ],
+    "traveler_profiles": [
+      "ROMANTIC",
+      "GROUP_TOUR",
+      "SOLO",
+      "HONEYMOON"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Florence",
@@ -678,9 +843,20 @@
     "country": "Turkey",
     "region": "Europe",
     "tags": [
+      "MEDICAL",
       "BUSINESS",
       "CULTURAL",
-      "LEISURE"
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "DIPLOMATIC_HUB",
+      "UNIVERSITY_CITY",
+      "MEDICAL_TOURISM"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "BLEISURE",
+      "MEDICAL_TRAVELER"
     ]
   },
   {
@@ -734,28 +910,6 @@
     ]
   },
   {
-    "name": "Brussels",
-    "country": "Belgium",
-    "region": "Europe",
-    "tags": [
-      "BUSINESS",
-      "CULTURAL",
-      "TRANSIT",
-      "VFR"
-    ],
-    "subcategories": [
-      "DIPLOMATIC_HUB",
-      "MICE",
-      "FOOD_CAPITAL",
-      "DIASPORA_HUB"
-    ],
-    "traveler_profiles": [
-      "VFR",
-      "EXPAT",
-      "BLEISURE"
-    ]
-  },
-  {
     "name": "Bruges",
     "country": "Belgium",
     "region": "Europe",
@@ -803,29 +957,6 @@
       "BUSINESS",
       "CULTURAL",
       "LEISURE"
-    ]
-  },
-  {
-    "name": "Zurich",
-    "country": "Switzerland",
-    "region": "Europe",
-    "tags": [
-      "BUSINESS",
-      "MEDICAL",
-      "LEISURE",
-      "VFR"
-    ],
-    "subcategories": [
-      "FINANCE_HUB",
-      "LUXURY_RESORT",
-      "MEDICAL_TOURISM",
-      "DIASPORA_HUB"
-    ],
-    "traveler_profiles": [
-      "VFR",
-      "EXPAT",
-      "LUXURY",
-      "MEDICAL_TRAVELER"
     ]
   },
   {
@@ -895,9 +1026,24 @@
     "region": "Europe",
     "tags": [
       "LEISURE",
-      "CULTURAL",
-      "BUSINESS"
-    ]
+      "LUXURY",
+      "NATURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "COASTAL_WALK",
+      "DAY_TRIP",
+      "ARTS_CRAFTS",
+      "ECO_TOURISM",
+      "FOOD_CAPITAL"
+    ],
+    "traveler_profiles": [
+      "LUXURY",
+      "ROMANTIC",
+      "GROUP_TOUR",
+      "SOLO"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Cannes",
@@ -1709,10 +1855,25 @@
     "country": "China",
     "region": "Asia",
     "tags": [
-      "BUSINESS",
       "CULTURAL",
-      "TRANSIT"
-    ]
+      "BUSINESS",
+      "GASTRONOMY",
+      "NIGHTLIFE"
+    ],
+    "subcategories": [
+      "OLD_TOWN",
+      "SKYSCRAPER_TOUR",
+      "PERFORMING_ARTS",
+      "RIVER_CRUISE",
+      "FOOD_CAPITAL"
+    ],
+    "traveler_profiles": [
+      "BUSINESS",
+      "BLEISURE",
+      "GROUP_TOUR",
+      "SOLO"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Guangzhou",
@@ -2798,16 +2959,6 @@
     ]
   },
   {
-    "name": "Colombo",
-    "country": "Sri Lanka",
-    "region": "Asia",
-    "tags": [
-      "BUSINESS",
-      "CULTURAL",
-      "LEISURE"
-    ]
-  },
-  {
     "name": "New York",
     "country": "United States",
     "region": "Americas",
@@ -3438,9 +3589,24 @@
     "region": "Americas",
     "tags": [
       "CULTURAL",
-      "BUSINESS",
-      "LEISURE"
-    ]
+      "ADVENTURE",
+      "GASTRONOMY",
+      "NATURE"
+    ],
+    "subcategories": [
+      "HISTORICAL_RUINS",
+      "DAY_TRIP",
+      "MARINE_RESERVE",
+      "FOOD_CAPITAL",
+      "EXTREME_SPORTS"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "GROUP_TOUR",
+      "SOLO",
+      "ADVENTURE"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Cusco",
@@ -3542,10 +3708,25 @@
     "country": "Brazil",
     "region": "Americas",
     "tags": [
-      "LEISURE",
       "CULTURAL",
+      "ADVENTURE",
+      "NATURE",
+      "LEISURE"
+    ],
+    "subcategories": [
+      "LANDMARK_TOUR",
+      "NATIONAL_PARK",
+      "PERFORMING_ARTS",
+      "MARINE_RESERVE",
+      "ECO_TOURISM"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "GROUP_TOUR",
+      "SOLO",
       "ADVENTURE"
-    ]
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Brasilia",
@@ -3794,9 +3975,24 @@
     "region": "Africa",
     "tags": [
       "CULTURAL",
-      "BUSINESS",
-      "TRANSIT"
-    ]
+      "HISTORICAL",
+      "RELIGIOUS",
+      "ADVENTURE"
+    ],
+    "subcategories": [
+      "UNESCO_SITE",
+      "HISTORICAL_RUINS",
+      "DESERT_EXPEDITION",
+      "RIVER_CRUISE",
+      "LOCAL_CUISINE"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "BACKPACKER",
+      "SOLO",
+      "PILGRIMAGE"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Alexandria",
@@ -4504,10 +4700,25 @@
     "country": "New Zealand",
     "region": "Oceania",
     "tags": [
-      "LEISURE",
-      "BUSINESS",
-      "ADVENTURE"
-    ]
+      "NATURE",
+      "ADVENTURE",
+      "CULTURAL",
+      "LEISURE"
+    ],
+    "subcategories": [
+      "MARINE_RESERVE",
+      "FILM_LOCATION",
+      "NATIONAL_PARK",
+      "WILDLIFE",
+      "ECO_TOURISM"
+    ],
+    "traveler_profiles": [
+      "ADVENTURE",
+      "FAMILY",
+      "GROUP_TOUR",
+      "BACKPACKER"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Wellington",
@@ -4708,50 +4919,9 @@
     ]
   },
   {
-    "name": "Pattaya",
-    "country": "Thailand",
-    "region": "Asia",
-    "tags": [
-      "MEDICAL",
-      "LEISURE",
-      "ADVENTURE"
-    ]
-  },
-  {
     "name": "Bumrungrad",
     "country": "Thailand",
     "region": "Asia",
-    "tags": [
-      "MEDICAL",
-      "LEISURE",
-      "BUSINESS"
-    ]
-  },
-  {
-    "name": "Ankara",
-    "country": "Turkey",
-    "region": "Europe",
-    "tags": [
-      "MEDICAL",
-      "BUSINESS",
-      "CULTURAL",
-      "EDUCATION"
-    ],
-    "subcategories": [
-      "DIPLOMATIC_HUB",
-      "UNIVERSITY_CITY",
-      "MEDICAL_TOURISM"
-    ],
-    "traveler_profiles": [
-      "STUDENT",
-      "BLEISURE",
-      "MEDICAL_TRAVELER"
-    ]
-  },
-  {
-    "name": "Izmir",
-    "country": "Turkey",
-    "region": "Europe",
     "tags": [
       "MEDICAL",
       "LEISURE",
@@ -4785,16 +4955,6 @@
     "tags": [
       "MEDICAL",
       "LEISURE",
-      "CULTURAL"
-    ]
-  },
-  {
-    "name": "Bangalore",
-    "country": "India",
-    "region": "Asia",
-    "tags": [
-      "MEDICAL",
-      "BUSINESS",
       "CULTURAL"
     ]
   },

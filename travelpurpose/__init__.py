@@ -12,7 +12,7 @@ Zero required dependencies — TravelPurpose OOP API uses only stdlib.
 Optional heavy API (predict_purpose / load) requires: pandas.
 """
 
-__version__ = "2.4.1"
+__version__ = "2.5.0"
 __author__ = "Travel Purpose Contributors"
 
 # ── Zero-dependency OOP API (always available) ────────────────────────────────

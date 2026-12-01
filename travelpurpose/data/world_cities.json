@@ -206,23 +206,23 @@
     "tags": [
       "CULTURAL",
       "LEISURE",
-      "BUSINESS",
-      "NIGHTLIFE",
-      "EDUCATION"
+      "GASTRONOMY",
+      "NIGHTLIFE"
     ],
     "subcategories": [
       "OLD_TOWN",
-      "BEER_TOURISM",
-      "UNIVERSITY_CITY",
-      "PARTY_DESTINATION",
-      "ARCHITECTURE"
+      "HISTORICAL_RUINS",
+      "ARCHITECTURE",
+      "FOOD_CAPITAL",
+      "BAR_DISTRICT"
     ],
     "traveler_profiles": [
-      "BACKPACKER",
-      "STUDENT",
       "GROUP_TOUR",
-      "SOLO"
-    ]
+      "SOLO",
+      "BACKPACKER",
+      "BLEISURE"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Warsaw",
@@ -239,25 +239,24 @@
     "country": "Hungary",
     "region": "Europe",
     "tags": [
-      "LEISURE",
       "CULTURAL",
-      "BUSINESS",
-      "NIGHTLIFE",
+      "LEISURE",
       "GASTRONOMY"
     ],
     "subcategories": [
+      "ARCHITECTURE",
       "THERMAL_SPA",
+      "HISTORICAL_RUINS",
       "OLD_TOWN",
-      "FOOD_CAPITAL",
-      "MEDICAL_TOURISM",
-      "PARTY_DESTINATION"
+      "FOOD_CAPITAL"
     ],
     "traveler_profiles": [
-      "GROUP_TOUR",
-      "MEDICAL_TRAVELER",
       "SOLO",
-      "BACKPACKER"
-    ]
+      "GROUP_TOUR",
+      "LUXURY",
+      "BLEISURE"
+    ],
+    "_data_source": "booking.com/attractions + tripadvisor/hotel-styles"
   },
   {
     "name": "Stockholm",
@@ -1000,22 +999,23 @@
     "country": "Iceland",
     "region": "Europe",
     "tags": [
+      "NATURE",
       "ADVENTURE",
-      "LEISURE",
-      "CULTURAL",
-      "NATURE"
+      "LEISURE"
     ],
     "subcategories": [
-      "NATIONAL_PARK",
       "VOLCANIC_LANDSCAPE",
-      "NORTHERN_LIGHTS",
+      "GLACIER",
+      "MARINE_RESERVE",
+      "THERMAL_SPA",
       "ECO_TOURISM"
     ],
     "traveler_profiles": [
       "SOLO",
       "GROUP_TOUR",
       "BACKPACKER"
-    ]
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Tallinn",
@@ -1602,19 +1602,22 @@
     "tags": [
       "CULTURAL",
       "RELIGIOUS",
-      "LEISURE",
       "GASTRONOMY"
     ],
     "subcategories": [
-      "UNESCO_SITE",
       "TEMPLE_CIRCUIT",
-      "OLD_TOWN",
-      "FOOD_CAPITAL"
+      "UNESCO_SITE",
+      "PERFORMING_ARTS",
+      "LOCAL_CUISINE",
+      "OLD_TOWN"
     ],
     "traveler_profiles": [
+      "GROUP_TOUR",
       "SOLO",
-      "GROUP_TOUR"
-    ]
+      "LUXURY",
+      "DIGITAL_NOMAD"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Hiroshima",
@@ -1868,9 +1871,24 @@
     "region": "Asia",
     "tags": [
       "CULTURAL",
-      "LEISURE",
-      "ADVENTURE"
-    ]
+      "NATURE",
+      "ADVENTURE",
+      "SPORTS"
+    ],
+    "subcategories": [
+      "TEMPLE_CIRCUIT",
+      "NATIONAL_PARK",
+      "WILDLIFE",
+      "TREKKING",
+      "SPA_WELLNESS"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "DIGITAL_NOMAD",
+      "SOLO",
+      "GROUP_TOUR"
+    ],
+    "_data_source": "booking.com/attractions + tripadvisor/hotel-styles"
   },
   {
     "name": "Phuket",
@@ -2165,21 +2183,25 @@
     "country": "Nepal",
     "region": "Asia",
     "tags": [
-      "ADVENTURE",
       "CULTURAL",
-      "RELIGIOUS"
+      "ADVENTURE",
+      "RELIGIOUS",
+      "GASTRONOMY"
     ],
     "subcategories": [
+      "UNESCO_SITE",
+      "TEMPLE_CIRCUIT",
       "TREKKING",
-      "PILGRIMAGE",
-      "BACKPACKING"
+      "SPIRITUAL_RETREAT",
+      "LOCAL_CUISINE"
     ],
     "traveler_profiles": [
       "BACKPACKER",
+      "GROUP_TOUR",
       "SOLO",
-      "PILGRIMAGE",
-      "GROUP_TOUR"
-    ]
+      "PILGRIMAGE"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Pokhara",
@@ -3924,25 +3946,23 @@
     "country": "South Africa",
     "region": "Africa",
     "tags": [
-      "LEISURE",
-      "ADVENTURE",
-      "CULTURAL",
-      "GASTRONOMY",
       "NATURE",
-      "EDUCATION"
+      "ADVENTURE",
+      "LEISURE"
     ],
     "subcategories": [
-      "BEACH_RESORT",
-      "WINE_REGION",
-      "ECO_TOURISM",
-      "UNIVERSITY_CITY"
+      "NATIONAL_PARK",
+      "WILDLIFE",
+      "MARINE_RESERVE",
+      "ECO_TOURISM"
     ],
     "traveler_profiles": [
-      "SOLO",
       "GROUP_TOUR",
-      "STUDENT",
-      "EXPAT"
-    ]
+      "SOLO",
+      "BACKPACKER",
+      "LUXURY"
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Durban",
@@ -4037,21 +4057,23 @@
     "country": "Morocco",
     "region": "Africa",
     "tags": [
-      "LEISURE",
-      "CULTURAL",
       "ADVENTURE",
+      "CULTURAL",
+      "NATURE",
       "GASTRONOMY"
     ],
     "subcategories": [
+      "DESERT_EXPEDITION",
       "OLD_TOWN",
-      "FOOD_CAPITAL",
-      "LUXURY_RESORT"
+      "LOCAL_CUISINE",
+      "ECO_TOURISM"
     ],
     "traveler_profiles": [
       "GROUP_TOUR",
       "SOLO",
       "LUXURY"
-    ]
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Fez",
@@ -4517,16 +4539,17 @@
       "LEISURE"
     ],
     "subcategories": [
-      "SKIING",
-      "TREKKING",
       "EXTREME_SPORTS",
-      "BACKPACKING"
+      "TREKKING",
+      "FILM_LOCATION",
+      "MARINE_RESERVE"
     ],
     "traveler_profiles": [
       "BACKPACKER",
       "SOLO",
       "GROUP_TOUR"
-    ]
+    ],
+    "_data_source": "booking.com/attractions"
   },
   {
     "name": "Rotorua",

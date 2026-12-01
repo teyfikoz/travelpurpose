@@ -16,6 +16,7 @@ __version__ = "2.4.1"
 __author__ = "Travel Purpose Contributors"
 
 from travelpurpose.classifier import load, predict_purpose, search, tags
+from travelpurpose.api import TravelPurpose, CityResult
 
 # v2.0 NEW: Explainability and analytics modules
 from travelpurpose.explainability import ExplainabilityEngine
@@ -29,6 +30,9 @@ __all__ = [
     "tags",
     "search",
     "load",
+    # OOP API
+    "TravelPurpose",
+    "CityResult",
     # v2.0 NEW: Advanced features
     "ExplainabilityEngine",
     "TemporalEngine",

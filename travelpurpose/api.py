@@ -30,6 +30,7 @@ Usage:
 from __future__ import annotations
 
 import json
+import unicodedata
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -290,7 +291,9 @@ _DEFAULT_CATEGORY = "BUSINESS"
 
 
 def _normalise(text: str) -> str:
-    return text.strip().lower()
+    """Lowercase + strip diacritics so Zürich == Zurich, Medellín == Medellin."""
+    stripped = unicodedata.normalize("NFKD", text.strip()).encode("ascii", "ignore").decode("ascii")
+    return stripped.lower()
 
 
 # ── CityResult ────────────────────────────────────────────────────────────────
@@ -354,6 +357,9 @@ class CityResult:
 
     def is_student_city(self) -> bool:
         return "EDUCATION" in self.categories or "STUDENT" in self.traveler_profiles
+
+    def is_religious(self) -> bool:
+        return "RELIGIOUS" in self.categories
 
     def has_subcategory(self, sub: str) -> bool:
         return sub.upper() in self.subcategories

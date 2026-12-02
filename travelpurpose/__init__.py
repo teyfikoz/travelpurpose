@@ -1,7 +1,7 @@
 """
 TravelPurpose - City Travel Purpose Classification Library
 
-Three-level taxonomy (434 cities):
+Three-level taxonomy (426 cities):
   Level 1 — 13 categories : BUSINESS, LEISURE, CULTURAL, TRANSIT, MEDICAL,
                              ADVENTURE, SPORTS, RELIGIOUS, EDUCATION,
                              VFR, NIGHTLIFE, GASTRONOMY, NATURE
@@ -12,7 +12,7 @@ Zero required dependencies — TravelPurpose OOP API uses only stdlib.
 Optional heavy API (predict_purpose / load) requires: pandas.
 """
 
-__version__ = "2.5.0"
+__version__ = "2.5.1"
 __author__ = "Travel Purpose Contributors"
 
 # ── Zero-dependency OOP API (always available) ────────────────────────────────

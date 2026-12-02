@@ -5499,16 +5499,6 @@
     ]
   },
   {
-    "name": "Medellín",
-    "country": "Colombia",
-    "region": "Americas",
-    "tags": [
-      "BUSINESS",
-      "LEISURE",
-      "CULTURAL"
-    ]
-  },
-  {
     "name": "Cali",
     "country": "Colombia",
     "region": "Americas",
@@ -5597,5 +5587,28 @@
       "ADVENTURE",
       "LEISURE"
     ]
+  },
+  {
+    "name": "Maldives",
+    "country": "Maldives",
+    "region": "Asia-Pacific",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "NATURE"
+    ],
+    "subcategories": [
+      "ISLAND",
+      "DIVING",
+      "ALL_INCLUSIVE",
+      "BEACH_RESORT"
+    ],
+    "traveler_profiles": [
+      "LUXURY",
+      "ROMANTIC",
+      "HONEYMOON",
+      "ADVENTURE"
+    ],
+    "_data_source": "cities_enhanced.json/wikidata+booking"
   }
 ]

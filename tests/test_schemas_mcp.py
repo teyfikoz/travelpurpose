@@ -1,5 +1,4 @@
 """Tests for travelpurpose schemas and MCP server tools."""
-import pytest
 
 
 class TestTravelpurposeSchemas:

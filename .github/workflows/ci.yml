@@ -12,5 +12,5 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - run: pip install pytest
-      - run: pip install -e .
+      - run: pip install -e .[mcp]
       - run: pytest tests/ -v

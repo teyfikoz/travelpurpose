@@ -1,7 +1,6 @@
 """FastMCP server for TravelPurpose — exposes travel purpose classification to LLM agents."""
 from __future__ import annotations
 
-from typing import Optional
 
 from mcp.server.fastmcp import FastMCP
 

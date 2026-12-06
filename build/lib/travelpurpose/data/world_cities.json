@@ -1,0 +1,5614 @@
+[
+  {
+    "name": "London",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT",
+      "VFR",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "MEGA_AIR_HUB",
+      "MUSEUMS",
+      "UNIVERSITY_CITY",
+      "THEATRE_SCENE",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "STUDENT",
+      "BLEISURE",
+      "LUXURY"
+    ]
+  },
+  {
+    "name": "Paris",
+    "country": "France",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "BUSINESS",
+      "VFR",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "UNESCO_SITE",
+      "FOOD_CAPITAL",
+      "LUXURY_RESORT",
+      "ROMANTIC",
+      "MUSEUMS",
+      "ARCHITECTURE",
+      "FASHION",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "LUXURY",
+      "GROUP_TOUR",
+      "BLEISURE"
+    ]
+  },
+  {
+    "name": "Berlin",
+    "country": "Germany",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE",
+      "VFR",
+      "NIGHTLIFE",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "STARTUP_HUB",
+      "ART_GALLERIES",
+      "MUSIC_SCENE",
+      "DIASPORA_HUB",
+      "OLD_TOWN"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "DIGITAL_NOMAD",
+      "STUDENT"
+    ]
+  },
+  {
+    "name": "Rome",
+    "country": "Italy",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "RELIGIOUS",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "UNESCO_SITE",
+      "HISTORICAL_RUINS",
+      "FOOD_CAPITAL",
+      "PILGRIMAGE",
+      "MUSEUMS"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "PILGRIMAGE",
+      "LUXURY"
+    ]
+  },
+  {
+    "name": "Madrid",
+    "country": "Spain",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "ARTS",
+      "LEISURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "MUSEUM_QUARTER",
+      "ROYAL_PALACE",
+      "PERFORMING_ARTS",
+      "OLD_TOWN",
+      "DAY_TRIP"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "BACKPACKER",
+      "BLEISURE"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "BUSINESS",
+      "NIGHTLIFE",
+      "GASTRONOMY",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "BEACH_RESORT",
+      "ARCHITECTURE",
+      "FOOD_CAPITAL",
+      "PARTY_DESTINATION",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR",
+      "STUDENT",
+      "EXPAT",
+      "BACKPACKER"
+    ]
+  },
+  {
+    "name": "Amsterdam",
+    "country": "Netherlands",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "LEISURE",
+      "CULTURAL",
+      "VFR",
+      "NIGHTLIFE"
+    ],
+    "subcategories": [
+      "MEGA_AIR_HUB",
+      "FINANCE_HUB",
+      "MUSIC_SCENE",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "DIGITAL_NOMAD",
+      "BLEISURE"
+    ]
+  },
+  {
+    "name": "Brussels",
+    "country": "Belgium",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "GASTRONOMY",
+      "LEISURE",
+      "BLEISURE"
+    ],
+    "subcategories": [
+      "OLD_TOWN",
+      "MUSEUM_QUARTER",
+      "FOOD_CAPITAL",
+      "DAY_TRIP",
+      "ARTS_CRAFTS"
+    ],
+    "traveler_profiles": [
+      "BLEISURE",
+      "GROUP_TOUR",
+      "BACKPACKER",
+      "SOLO"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Vienna",
+    "country": "Austria",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE",
+      "VFR",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "DIPLOMATIC_HUB",
+      "PERFORMING_ARTS",
+      "FOOD_CAPITAL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "GROUP_TOUR"
+    ]
+  },
+  {
+    "name": "Prague",
+    "country": "Czech Republic",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "GASTRONOMY",
+      "NIGHTLIFE"
+    ],
+    "subcategories": [
+      "OLD_TOWN",
+      "HISTORICAL_RUINS",
+      "ARCHITECTURE",
+      "FOOD_CAPITAL",
+      "BAR_DISTRICT"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "BACKPACKER",
+      "BLEISURE"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Warsaw",
+    "country": "Poland",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "HISTORICAL",
+      "ARTS",
+      "LEISURE"
+    ],
+    "subcategories": [
+      "OLD_TOWN",
+      "HISTORICAL_RUINS",
+      "PERFORMING_ARTS",
+      "RIVER_CRUISE",
+      "MUSEUM_QUARTER"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "BACKPACKER",
+      "BLEISURE"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Budapest",
+    "country": "Hungary",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "ARCHITECTURE",
+      "THERMAL_SPA",
+      "HISTORICAL_RUINS",
+      "OLD_TOWN",
+      "FOOD_CAPITAL"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR",
+      "LUXURY",
+      "BLEISURE"
+    ],
+    "_data_source": "booking.com/attractions + tripadvisor/hotel-styles"
+  },
+  {
+    "name": "Stockholm",
+    "country": "Sweden",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "STARTUP_HUB",
+      "DESIGN_HUB",
+      "FOOD_CAPITAL"
+    ],
+    "traveler_profiles": [
+      "BLEISURE",
+      "DIGITAL_NOMAD",
+      "EXPAT"
+    ]
+  },
+  {
+    "name": "Copenhagen",
+    "country": "Denmark",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "GASTRONOMY",
+      "DESIGN"
+    ],
+    "subcategories": [
+      "OLD_TOWN",
+      "CANAL_CRUISE",
+      "MUSEUM_QUARTER",
+      "THEME_PARK",
+      "DAY_TRIP"
+    ],
+    "traveler_profiles": [
+      "FAMILY",
+      "GROUP_TOUR",
+      "SOLO",
+      "ROMANTIC"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Oslo",
+    "country": "Norway",
+    "region": "Europe",
+    "tags": [
+      "NATURE",
+      "CULTURAL",
+      "LEISURE",
+      "ECO"
+    ],
+    "subcategories": [
+      "FJORD_CRUISE",
+      "MUSEUM_QUARTER",
+      "NATIONAL_PARK",
+      "ISLAND_HOP",
+      "ECO_TOURISM"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "ADVENTURE",
+      "ROMANTIC"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Helsinki",
+    "country": "Finland",
+    "region": "Europe",
+    "tags": [
+      "NATURE",
+      "CULTURAL",
+      "LEISURE",
+      "DESIGN"
+    ],
+    "subcategories": [
+      "ISLAND_HOP",
+      "OLD_TOWN",
+      "DAY_TRIP",
+      "CANAL_CRUISE",
+      "MUSEUM_QUARTER"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR",
+      "ROMANTIC",
+      "BACKPACKER"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Zurich",
+    "country": "Switzerland",
+    "region": "Europe",
+    "tags": [
+      "NATURE",
+      "LEISURE",
+      "BLEISURE",
+      "LUXURY"
+    ],
+    "subcategories": [
+      "MOUNTAIN_EXCURSION",
+      "DAY_TRIP",
+      "MUSEUM_QUARTER",
+      "OLD_TOWN",
+      "ECO_TOURISM"
+    ],
+    "traveler_profiles": [
+      "BLEISURE",
+      "GROUP_TOUR",
+      "LUXURY",
+      "SOLO"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Geneva",
+    "country": "Switzerland",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "MEDICAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Lisbon",
+    "country": "Portugal",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "GASTRONOMY",
+      "ARTS"
+    ],
+    "subcategories": [
+      "RIVER_CRUISE",
+      "PERFORMING_ARTS",
+      "OLD_TOWN",
+      "DAY_TRIP",
+      "UNESCO_SITE"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "SOLO",
+      "GROUP_TOUR",
+      "ROMANTIC"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Porto",
+    "country": "Portugal",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "WINE_REGION",
+      "OLD_TOWN",
+      "FOOD_CAPITAL"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR",
+      "BACKPACKER"
+    ]
+  },
+  {
+    "name": "Athens",
+    "country": "Greece",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "TRANSIT",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "UNESCO_SITE",
+      "HISTORICAL_RUINS",
+      "FOOD_CAPITAL",
+      "PORT_OF_CALL"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "CRUISE",
+      "SOLO"
+    ]
+  },
+  {
+    "name": "Dublin",
+    "country": "Ireland",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "GASTRONOMY",
+      "HISTORICAL"
+    ],
+    "subcategories": [
+      "DISTILLERY_TOUR",
+      "HISTORICAL_RUINS",
+      "NATIONAL_PARK",
+      "DAY_TRIP",
+      "OLD_TOWN"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "BACKPACKER",
+      "SOLO",
+      "BLEISURE"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Edinburgh",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "UNIVERSITY_CITY",
+      "OLD_TOWN",
+      "PERFORMING_ARTS"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "GROUP_TOUR",
+      "SOLO"
+    ]
+  },
+  {
+    "name": "Manchester",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "SPORTS",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Birmingham",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Glasgow",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Frankfurt",
+    "country": "Germany",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "TRANSIT",
+      "CULTURAL",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "MEGA_AIR_HUB",
+      "MICE",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "BLEISURE",
+      "EXPAT"
+    ]
+  },
+  {
+    "name": "Munich",
+    "country": "Germany",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE",
+      "VFR",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "MICE",
+      "FOOD_CAPITAL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "BLEISURE",
+      "GROUP_TOUR"
+    ]
+  },
+  {
+    "name": "Hamburg",
+    "country": "Germany",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "PORT_OF_CALL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "CRUISE"
+    ]
+  },
+  {
+    "name": "Cologne",
+    "country": "Germany",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE",
+      "VFR"
+    ],
+    "subcategories": [
+      "DIASPORA_HUB",
+      "MICE"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "GROUP_TOUR"
+    ]
+  },
+  {
+    "name": "Dusseldorf",
+    "country": "Germany",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "MICE",
+      "FASHION",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "BLEISURE"
+    ]
+  },
+  {
+    "name": "Stuttgart",
+    "country": "Germany",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "BLEISURE"
+    ]
+  },
+  {
+    "name": "Milan",
+    "country": "Italy",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "ARTS",
+      "BLEISURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "MUSEUM_QUARTER",
+      "ARCHITECTURE",
+      "SPORTS_STADIUM",
+      "DAY_TRIP",
+      "FOOD_CAPITAL"
+    ],
+    "traveler_profiles": [
+      "BUSINESS",
+      "BLEISURE",
+      "GROUP_TOUR",
+      "SOLO"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Venice",
+    "country": "Italy",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "ARTS",
+      "LEISURE",
+      "ROMANTIC"
+    ],
+    "subcategories": [
+      "CANAL_CRUISE",
+      "HISTORICAL_RUINS",
+      "ARCHITECTURE",
+      "PERFORMING_ARTS",
+      "ISLAND_HOP"
+    ],
+    "traveler_profiles": [
+      "ROMANTIC",
+      "GROUP_TOUR",
+      "SOLO",
+      "HONEYMOON"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Florence",
+    "country": "Italy",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "UNESCO_SITE",
+      "ART_GALLERIES",
+      "FOOD_CAPITAL",
+      "ARCHITECTURE"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "LUXURY"
+    ]
+  },
+  {
+    "name": "Naples",
+    "country": "Italy",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Turin",
+    "country": "Italy",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Palermo",
+    "country": "Italy",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Istanbul",
+    "country": "Turkey",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "TRANSIT",
+      "MEDICAL",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "UNESCO_SITE",
+      "FOOD_CAPITAL",
+      "MEGA_AIR_HUB",
+      "OLD_TOWN",
+      "HAIR_TRANSPLANT",
+      "MEDICAL_TOURISM",
+      "MICE",
+      "SHOPPING_DESTINATION"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "MEDICAL_TRAVELER",
+      "BLEISURE",
+      "VFR",
+      "SOLO"
+    ]
+  },
+  {
+    "name": "Ankara",
+    "country": "Turkey",
+    "region": "Europe",
+    "tags": [
+      "MEDICAL",
+      "BUSINESS",
+      "CULTURAL",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "DIPLOMATIC_HUB",
+      "UNIVERSITY_CITY",
+      "MEDICAL_TOURISM"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "BLEISURE",
+      "MEDICAL_TRAVELER"
+    ]
+  },
+  {
+    "name": "Izmir",
+    "country": "Turkey",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "BUSINESS",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Antalya",
+    "country": "Turkey",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "CULTURAL"
+    ],
+    "subcategories": [
+      "BEACH_RESORT",
+      "ALL_INCLUSIVE",
+      "HISTORICAL_RUINS"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "VFR",
+      "SOLO"
+    ]
+  },
+  {
+    "name": "Bodrum",
+    "country": "Turkey",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Cappadocia",
+    "country": "Turkey",
+    "region": "Europe",
+    "tags": [
+      "ADVENTURE",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Bruges",
+    "country": "Belgium",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Ghent",
+    "country": "Belgium",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Rotterdam",
+    "country": "Netherlands",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "TRANSIT",
+      "CULTURAL",
+      "VFR"
+    ],
+    "subcategories": [
+      "PORT_OF_CALL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "CRUISE"
+    ]
+  },
+  {
+    "name": "The Hague",
+    "country": "Netherlands",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Basel",
+    "country": "Switzerland",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "MEDICAL"
+    ]
+  },
+  {
+    "name": "Bern",
+    "country": "Switzerland",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Interlaken",
+    "country": "Switzerland",
+    "region": "Europe",
+    "tags": [
+      "ADVENTURE",
+      "LEISURE",
+      "SPORTS"
+    ],
+    "subcategories": [
+      "EXTREME_SPORTS",
+      "SKIING",
+      "TREKKING",
+      "GLACIER"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR",
+      "BACKPACKER"
+    ]
+  },
+  {
+    "name": "Zermatt",
+    "country": "Switzerland",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "SPORTS",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Monaco",
+    "country": "Monaco",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "SPORTS",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Nice",
+    "country": "France",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "LUXURY",
+      "NATURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "COASTAL_WALK",
+      "DAY_TRIP",
+      "ARTS_CRAFTS",
+      "ECO_TOURISM",
+      "FOOD_CAPITAL"
+    ],
+    "traveler_profiles": [
+      "LUXURY",
+      "ROMANTIC",
+      "GROUP_TOUR",
+      "SOLO"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Cannes",
+    "country": "France",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "BUSINESS",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Lyon",
+    "country": "France",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE",
+      "GASTRONOMY",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "FOOD_CAPITAL",
+      "WINE_REGION",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "GROUP_TOUR"
+    ]
+  },
+  {
+    "name": "Marseille",
+    "country": "France",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "BUSINESS",
+      "CULTURAL",
+      "VFR",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "PORT_OF_CALL",
+      "DIASPORA_HUB",
+      "FOOD_CAPITAL"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "CRUISE"
+    ]
+  },
+  {
+    "name": "Bordeaux",
+    "country": "France",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "WINE_REGION",
+      "UNESCO_SITE",
+      "FOOD_CAPITAL"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "LUXURY"
+    ]
+  },
+  {
+    "name": "Strasbourg",
+    "country": "France",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE",
+      "VFR",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "DIPLOMATIC_HUB",
+      "UNIVERSITY_CITY",
+      "OLD_TOWN"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "VFR",
+      "EXPAT"
+    ]
+  },
+  {
+    "name": "Reykjavik",
+    "country": "Iceland",
+    "region": "Europe",
+    "tags": [
+      "NATURE",
+      "ADVENTURE",
+      "LEISURE"
+    ],
+    "subcategories": [
+      "VOLCANIC_LANDSCAPE",
+      "GLACIER",
+      "MARINE_RESERVE",
+      "THERMAL_SPA",
+      "ECO_TOURISM"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR",
+      "BACKPACKER"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Tallinn",
+    "country": "Estonia",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS",
+      "NIGHTLIFE"
+    ],
+    "subcategories": [
+      "OLD_TOWN",
+      "STARTUP_HUB",
+      "PARTY_DESTINATION"
+    ],
+    "traveler_profiles": [
+      "DIGITAL_NOMAD",
+      "EXPAT",
+      "SOLO"
+    ]
+  },
+  {
+    "name": "Riga",
+    "country": "Latvia",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Vilnius",
+    "country": "Lithuania",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Krakow",
+    "country": "Poland",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "UNESCO_SITE",
+      "OLD_TOWN",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "GROUP_TOUR",
+      "BACKPACKER"
+    ]
+  },
+  {
+    "name": "Gdansk",
+    "country": "Poland",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Wroclaw",
+    "country": "Poland",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Bratislava",
+    "country": "Slovakia",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Ljubljana",
+    "country": "Slovenia",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Zagreb",
+    "country": "Croatia",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Split",
+    "country": "Croatia",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Dubrovnik",
+    "country": "Croatia",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Sarajevo",
+    "country": "Bosnia",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Belgrade",
+    "country": "Serbia",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Bucharest",
+    "country": "Romania",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Cluj-Napoca",
+    "country": "Romania",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Sofia",
+    "country": "Bulgaria",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Skopje",
+    "country": "North Macedonia",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Tirana",
+    "country": "Albania",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Podgorica",
+    "country": "Montenegro",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Kotor",
+    "country": "Montenegro",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Valletta",
+    "country": "Malta",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Nicosia",
+    "country": "Cyprus",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "LEISURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Limassol",
+    "country": "Cyprus",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "LEISURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Thessaloniki",
+    "country": "Greece",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Santorini",
+    "country": "Greece",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Mykonos",
+    "country": "Greece",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Heraklion",
+    "country": "Greece",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Innsbruck",
+    "country": "Austria",
+    "region": "Europe",
+    "tags": [
+      "SPORTS",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Salzburg",
+    "country": "Austria",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Graz",
+    "country": "Austria",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Kiev",
+    "country": "Ukraine",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Lviv",
+    "country": "Ukraine",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Minsk",
+    "country": "Belarus",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Chisinau",
+    "country": "Moldova",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Tbilisi",
+    "country": "Georgia",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Yerevan",
+    "country": "Armenia",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Baku",
+    "country": "Azerbaijan",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Moscow",
+    "country": "Russia",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT"
+    ]
+  },
+  {
+    "name": "Saint Petersburg",
+    "country": "Russia",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Kazan",
+    "country": "Russia",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Novosibirsk",
+    "country": "Russia",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Seville",
+    "country": "Spain",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Valencia",
+    "country": "Spain",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Bilbao",
+    "country": "Spain",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Malaga",
+    "country": "Spain",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Ibiza",
+    "country": "Spain",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "SPORTS",
+      "ADVENTURE",
+      "NIGHTLIFE"
+    ],
+    "subcategories": [
+      "PARTY_DESTINATION",
+      "BEACH_RESORT",
+      "CLUB_SCENE"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR"
+    ]
+  },
+  {
+    "name": "Palma",
+    "country": "Spain",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Alicante",
+    "country": "Spain",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "BUSINESS",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Tenerife",
+    "country": "Spain",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Gran Canaria",
+    "country": "Spain",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Tokyo",
+    "country": "Japan",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "TRANSIT",
+      "GASTRONOMY",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "FOOD_CAPITAL",
+      "TECHNOLOGY_HUB",
+      "ANIME_CULTURE",
+      "UNIVERSITY_CITY",
+      "MEGA_AIR_HUB"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "STUDENT",
+      "BLEISURE"
+    ]
+  },
+  {
+    "name": "Osaka",
+    "country": "Japan",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "FOOD_CAPITAL",
+      "OLD_TOWN",
+      "SHOPPING_DESTINATION"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "BACKPACKER"
+    ]
+  },
+  {
+    "name": "Kyoto",
+    "country": "Japan",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "RELIGIOUS",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "TEMPLE_CIRCUIT",
+      "UNESCO_SITE",
+      "PERFORMING_ARTS",
+      "LOCAL_CUISINE",
+      "OLD_TOWN"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "LUXURY",
+      "DIGITAL_NOMAD"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Hiroshima",
+    "country": "Japan",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Sapporo",
+    "country": "Japan",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "SPORTS",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Fukuoka",
+    "country": "Japan",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Seoul",
+    "country": "South Korea",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT",
+      "GASTRONOMY",
+      "MEDICAL"
+    ],
+    "subcategories": [
+      "STARTUP_HUB",
+      "FOOD_CAPITAL",
+      "MUSIC_SCENE",
+      "MEDICAL_TOURISM",
+      "SHOPPING_DESTINATION"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "STUDENT",
+      "MEDICAL_TRAVELER",
+      "BLEISURE"
+    ]
+  },
+  {
+    "name": "Busan",
+    "country": "South Korea",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "BUSINESS",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Jeju",
+    "country": "South Korea",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Beijing",
+    "country": "China",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "TRANSIT"
+    ]
+  },
+  {
+    "name": "Shanghai",
+    "country": "China",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "GASTRONOMY",
+      "NIGHTLIFE"
+    ],
+    "subcategories": [
+      "OLD_TOWN",
+      "SKYSCRAPER_TOUR",
+      "PERFORMING_ARTS",
+      "RIVER_CRUISE",
+      "FOOD_CAPITAL"
+    ],
+    "traveler_profiles": [
+      "BUSINESS",
+      "BLEISURE",
+      "GROUP_TOUR",
+      "SOLO"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Guangzhou",
+    "country": "China",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "TRANSIT",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Shenzhen",
+    "country": "China",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Chengdu",
+    "country": "China",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Chongqing",
+    "country": "China",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Hangzhou",
+    "country": "China",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Xian",
+    "country": "China",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Hong Kong",
+    "country": "Hong Kong",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "TRANSIT",
+      "LEISURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "MEGA_AIR_HUB",
+      "FOOD_CAPITAL",
+      "SHOPPING_DESTINATION"
+    ],
+    "traveler_profiles": [
+      "BLEISURE",
+      "EXPAT",
+      "LUXURY"
+    ]
+  },
+  {
+    "name": "Macau",
+    "country": "Macau",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "BUSINESS",
+      "NIGHTLIFE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "CASINO",
+      "FOOD_CAPITAL",
+      "PORT_OF_CALL"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "LUXURY"
+    ]
+  },
+  {
+    "name": "Singapore",
+    "country": "Singapore",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "TRANSIT",
+      "MEDICAL"
+    ],
+    "subcategories": [
+      "MEGA_AIR_HUB",
+      "FINANCE_HUB",
+      "MEDICAL_TOURISM",
+      "FOOD_CAPITAL",
+      "STARTUP_HUB",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "EXPAT",
+      "BLEISURE",
+      "STUDENT",
+      "MEDICAL_TRAVELER"
+    ]
+  },
+  {
+    "name": "Bangkok",
+    "country": "Thailand",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "MEDICAL",
+      "NIGHTLIFE"
+    ],
+    "subcategories": [
+      "MEDICAL_TOURISM",
+      "FOOD_CAPITAL",
+      "MEGA_AIR_HUB",
+      "BACKPACKING",
+      "PARTY_DESTINATION"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "MEDICAL_TRAVELER",
+      "GROUP_TOUR",
+      "SOLO"
+    ]
+  },
+  {
+    "name": "Chiang Mai",
+    "country": "Thailand",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "NATURE",
+      "ADVENTURE",
+      "SPORTS"
+    ],
+    "subcategories": [
+      "TEMPLE_CIRCUIT",
+      "NATIONAL_PARK",
+      "WILDLIFE",
+      "TREKKING",
+      "SPA_WELLNESS"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "DIGITAL_NOMAD",
+      "SOLO",
+      "GROUP_TOUR"
+    ],
+    "_data_source": "booking.com/attractions + tripadvisor/hotel-styles"
+  },
+  {
+    "name": "Phuket",
+    "country": "Thailand",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS",
+      "NIGHTLIFE"
+    ],
+    "subcategories": [
+      "BEACH_RESORT",
+      "DIVING",
+      "PARTY_DESTINATION"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "BACKPACKER"
+    ]
+  },
+  {
+    "name": "Pattaya",
+    "country": "Thailand",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Kuala Lumpur",
+    "country": "Malaysia",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "TRANSIT",
+      "CULTURAL",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "MEGA_AIR_HUB",
+      "FOOD_CAPITAL",
+      "SHOPPING_DESTINATION",
+      "MEDICAL_TOURISM"
+    ],
+    "traveler_profiles": [
+      "BLEISURE",
+      "MEDICAL_TRAVELER",
+      "EXPAT"
+    ]
+  },
+  {
+    "name": "Penang",
+    "country": "Malaysia",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "MEDICAL",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "MEDICAL_TOURISM",
+      "FOOD_CAPITAL",
+      "OLD_TOWN"
+    ],
+    "traveler_profiles": [
+      "MEDICAL_TRAVELER",
+      "EXPAT"
+    ]
+  },
+  {
+    "name": "Langkawi",
+    "country": "Malaysia",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Jakarta",
+    "country": "Indonesia",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT"
+    ]
+  },
+  {
+    "name": "Bali",
+    "country": "Indonesia",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE",
+      "GASTRONOMY",
+      "NATURE"
+    ],
+    "subcategories": [
+      "BEACH_RESORT",
+      "SPIRITUAL_RETREAT",
+      "FOOD_CAPITAL",
+      "DIVING",
+      "BACKPACKING"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "SOLO",
+      "DIGITAL_NOMAD",
+      "GROUP_TOUR"
+    ]
+  },
+  {
+    "name": "Yogyakarta",
+    "country": "Indonesia",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "RELIGIOUS"
+    ]
+  },
+  {
+    "name": "Surabaya",
+    "country": "Indonesia",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Lombok",
+    "country": "Indonesia",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Manila",
+    "country": "Philippines",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT"
+    ]
+  },
+  {
+    "name": "Cebu",
+    "country": "Philippines",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Boracay",
+    "country": "Philippines",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Hanoi",
+    "country": "Vietnam",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Da Nang",
+    "country": "Vietnam",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Hoi An",
+    "country": "Vietnam",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Phnom Penh",
+    "country": "Cambodia",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Siem Reap",
+    "country": "Cambodia",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Vientiane",
+    "country": "Laos",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Yangon",
+    "country": "Myanmar",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Naypyidaw",
+    "country": "Myanmar",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Dhaka",
+    "country": "Bangladesh",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT"
+    ]
+  },
+  {
+    "name": "Colombo",
+    "country": "Sri Lanka",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Kathmandu",
+    "country": "Nepal",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "RELIGIOUS",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "UNESCO_SITE",
+      "TEMPLE_CIRCUIT",
+      "TREKKING",
+      "SPIRITUAL_RETREAT",
+      "LOCAL_CUISINE"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "GROUP_TOUR",
+      "SOLO",
+      "PILGRIMAGE"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Pokhara",
+    "country": "Nepal",
+    "region": "Asia",
+    "tags": [
+      "ADVENTURE",
+      "LEISURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Thimphu",
+    "country": "Bhutan",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "RELIGIOUS"
+    ]
+  },
+  {
+    "name": "Karachi",
+    "country": "Pakistan",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT"
+    ]
+  },
+  {
+    "name": "Lahore",
+    "country": "Pakistan",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Islamabad",
+    "country": "Pakistan",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Mumbai",
+    "country": "India",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "FILM_LOCATION",
+      "PORT_OF_CALL"
+    ],
+    "traveler_profiles": [
+      "BLEISURE",
+      "VFR",
+      "EXPAT"
+    ]
+  },
+  {
+    "name": "Delhi",
+    "country": "India",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "TRANSIT",
+      "VFR",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "MEGA_AIR_HUB",
+      "HISTORICAL_RUINS",
+      "DIPLOMATIC_HUB",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "VFR",
+      "BLEISURE",
+      "STUDENT"
+    ]
+  },
+  {
+    "name": "Bengaluru",
+    "country": "India",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "TECH_HUB",
+      "STARTUP_HUB",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "BLEISURE",
+      "DIGITAL_NOMAD",
+      "STUDENT",
+      "EXPAT"
+    ]
+  },
+  {
+    "name": "Hyderabad",
+    "country": "India",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Chennai",
+    "country": "India",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "MEDICAL"
+    ]
+  },
+  {
+    "name": "Kolkata",
+    "country": "India",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Jaipur",
+    "country": "India",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Agra",
+    "country": "India",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Varanasi",
+    "country": "India",
+    "region": "Asia",
+    "tags": [
+      "RELIGIOUS",
+      "CULTURAL",
+      "LEISURE"
+    ],
+    "subcategories": [
+      "PILGRIMAGE",
+      "TEMPLE_CIRCUIT",
+      "BACKPACKING"
+    ],
+    "traveler_profiles": [
+      "PILGRIMAGE",
+      "BACKPACKER",
+      "SOLO"
+    ]
+  },
+  {
+    "name": "Goa",
+    "country": "India",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Kochi",
+    "country": "India",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Dubai",
+    "country": "United Arab Emirates",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "BUSINESS",
+      "TRANSIT",
+      "VFR"
+    ],
+    "subcategories": [
+      "LUXURY_RESORT",
+      "MEGA_AIR_HUB",
+      "SHOPPING_DESTINATION",
+      "FINANCE_HUB",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "LUXURY",
+      "BLEISURE",
+      "MEDICAL_TRAVELER"
+    ]
+  },
+  {
+    "name": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "LEISURE",
+      "CULTURAL",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "MICE",
+      "LUXURY_RESORT",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "BLEISURE",
+      "LUXURY"
+    ]
+  },
+  {
+    "name": "Sharjah",
+    "country": "United Arab Emirates",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Doha",
+    "country": "Qatar",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "TRANSIT",
+      "CULTURAL",
+      "VFR"
+    ],
+    "subcategories": [
+      "MEGA_AIR_HUB",
+      "MICE",
+      "FINANCE_HUB",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "BLEISURE"
+    ]
+  },
+  {
+    "name": "Riyadh",
+    "country": "Saudi Arabia",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "RELIGIOUS",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "MICE",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "BLEISURE"
+    ]
+  },
+  {
+    "name": "Jeddah",
+    "country": "Saudi Arabia",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "RELIGIOUS",
+      "CULTURAL",
+      "VFR"
+    ],
+    "subcategories": [
+      "PILGRIMAGE",
+      "PORT_OF_CALL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "PILGRIMAGE"
+    ]
+  },
+  {
+    "name": "Mecca",
+    "country": "Saudi Arabia",
+    "region": "Asia",
+    "tags": [
+      "RELIGIOUS",
+      "CULTURAL",
+      "TRANSIT"
+    ],
+    "subcategories": [
+      "PILGRIMAGE",
+      "MOSQUE_CIRCUIT"
+    ],
+    "traveler_profiles": [
+      "PILGRIMAGE",
+      "GROUP_TOUR"
+    ]
+  },
+  {
+    "name": "Medina",
+    "country": "Saudi Arabia",
+    "region": "Asia",
+    "tags": [
+      "RELIGIOUS",
+      "CULTURAL",
+      "LEISURE"
+    ],
+    "subcategories": [
+      "PILGRIMAGE",
+      "MOSQUE_CIRCUIT"
+    ],
+    "traveler_profiles": [
+      "PILGRIMAGE",
+      "GROUP_TOUR"
+    ]
+  },
+  {
+    "name": "Kuwait City",
+    "country": "Kuwait",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE",
+      "VFR"
+    ],
+    "subcategories": [
+      "DIASPORA_HUB",
+      "FINANCE_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT"
+    ]
+  },
+  {
+    "name": "Manama",
+    "country": "Bahrain",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "LEISURE",
+      "CULTURAL",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT"
+    ]
+  },
+  {
+    "name": "Muscat",
+    "country": "Oman",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE",
+      "VFR"
+    ],
+    "subcategories": [
+      "DIASPORA_HUB",
+      "ECO_TOURISM"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT"
+    ]
+  },
+  {
+    "name": "Amman",
+    "country": "Jordan",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Petra",
+    "country": "Jordan",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Beirut",
+    "country": "Lebanon",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Tel Aviv",
+    "country": "Israel",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Jerusalem",
+    "country": "Israel",
+    "region": "Asia",
+    "tags": [
+      "RELIGIOUS",
+      "CULTURAL",
+      "LEISURE"
+    ],
+    "subcategories": [
+      "PILGRIMAGE",
+      "UNESCO_SITE",
+      "CHURCH_ROUTE",
+      "MOSQUE_CIRCUIT",
+      "JEWISH_HERITAGE"
+    ],
+    "traveler_profiles": [
+      "PILGRIMAGE",
+      "GROUP_TOUR",
+      "SOLO"
+    ]
+  },
+  {
+    "name": "Tehran",
+    "country": "Iran",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Isfahan",
+    "country": "Iran",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Taipei",
+    "country": "Taiwan",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT"
+    ]
+  },
+  {
+    "name": "Kaohsiung",
+    "country": "Taiwan",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Ulaanbaatar",
+    "country": "Mongolia",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Almaty",
+    "country": "Kazakhstan",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Nur-Sultan",
+    "country": "Kazakhstan",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Tashkent",
+    "country": "Uzbekistan",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Samarkand",
+    "country": "Uzbekistan",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Bishkek",
+    "country": "Kyrgyzstan",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Maldives Male",
+    "country": "Maldives",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "New York",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT",
+      "VFR",
+      "GASTRONOMY",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "PERFORMING_ARTS",
+      "MUSEUMS",
+      "FOOD_CAPITAL",
+      "UNIVERSITY_CITY",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "LUXURY",
+      "STUDENT",
+      "BLEISURE"
+    ]
+  },
+  {
+    "name": "Los Angeles",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "BUSINESS",
+      "CULTURAL",
+      "VFR",
+      "GASTRONOMY",
+      "NIGHTLIFE"
+    ],
+    "subcategories": [
+      "FILM_LOCATION",
+      "BEACH_RESORT",
+      "FOOD_CAPITAL",
+      "MUSIC_SCENE",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "GROUP_TOUR",
+      "SOLO"
+    ]
+  },
+  {
+    "name": "Chicago",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT"
+    ]
+  },
+  {
+    "name": "Houston",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "MEDICAL"
+    ]
+  },
+  {
+    "name": "Phoenix",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "LEISURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Philadelphia",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "MEDICAL"
+    ]
+  },
+  {
+    "name": "San Antonio",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "San Diego",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "BUSINESS",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Dallas",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "TRANSIT",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "San Jose",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Austin",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "LEISURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Jacksonville",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "LEISURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "San Francisco",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE",
+      "EDUCATION",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "TECH_HUB",
+      "STARTUP_HUB",
+      "FOOD_CAPITAL",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "DIGITAL_NOMAD",
+      "BLEISURE",
+      "STUDENT",
+      "EXPAT"
+    ]
+  },
+  {
+    "name": "Columbus",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Indianapolis",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "SPORTS",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Seattle",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Denver",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Nashville",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Oklahoma City",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "El Paso",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Boston",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "MEDICAL",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "UNIVERSITY_CITY",
+      "MEDICAL_TOURISM",
+      "HISTORICAL_RUINS"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "MEDICAL_TRAVELER",
+      "BLEISURE"
+    ]
+  },
+  {
+    "name": "Portland",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Las Vegas",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "SPORTS",
+      "BUSINESS",
+      "NIGHTLIFE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "CASINO",
+      "PARTY_DESTINATION",
+      "MUSIC_SCENE",
+      "LUXURY_RESORT",
+      "FOOD_CAPITAL"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "LUXURY"
+    ]
+  },
+  {
+    "name": "Miami",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "BUSINESS",
+      "CULTURAL",
+      "VFR",
+      "NIGHTLIFE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "BEACH_RESORT",
+      "PARTY_DESTINATION",
+      "FOOD_CAPITAL",
+      "PORT_OF_CALL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "LUXURY",
+      "CRUISE",
+      "SOLO"
+    ]
+  },
+  {
+    "name": "Atlanta",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "TRANSIT",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Minneapolis",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "New Orleans",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Tampa",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "BUSINESS",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Orlando",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "SPORTS",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Honolulu",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Toronto",
+    "country": "Canada",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "MEDICAL",
+      "VFR",
+      "EDUCATION",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "UNIVERSITY_CITY",
+      "FOOD_CAPITAL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "STUDENT",
+      "BLEISURE"
+    ]
+  },
+  {
+    "name": "Montreal",
+    "country": "Canada",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE",
+      "EDUCATION",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "UNIVERSITY_CITY",
+      "FOOD_CAPITAL",
+      "MUSIC_SCENE",
+      "OLD_TOWN"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "EXPAT",
+      "SOLO"
+    ]
+  },
+  {
+    "name": "Vancouver",
+    "country": "Canada",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "BUSINESS",
+      "CULTURAL",
+      "EDUCATION",
+      "VFR",
+      "NATURE"
+    ],
+    "subcategories": [
+      "UNIVERSITY_CITY",
+      "ECO_TOURISM",
+      "FOOD_CAPITAL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "EXPAT",
+      "VFR"
+    ]
+  },
+  {
+    "name": "Calgary",
+    "country": "Canada",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Ottawa",
+    "country": "Canada",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Edmonton",
+    "country": "Canada",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Quebec City",
+    "country": "Canada",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Whistler",
+    "country": "Canada",
+    "region": "Americas",
+    "tags": [
+      "SPORTS",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Mexico City",
+    "country": "Mexico",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "TRANSIT",
+      "GASTRONOMY",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "FOOD_CAPITAL",
+      "HISTORICAL_RUINS",
+      "FILM_LOCATION",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "STUDENT",
+      "EXPAT"
+    ]
+  },
+  {
+    "name": "Guadalajara",
+    "country": "Mexico",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Monterrey",
+    "country": "Mexico",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Cancun",
+    "country": "Mexico",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Tijuana",
+    "country": "Mexico",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Playa del Carmen",
+    "country": "Mexico",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Havana",
+    "country": "Cuba",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Bogota",
+    "country": "Colombia",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Medellin",
+    "country": "Colombia",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "LEISURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Cartagena",
+    "country": "Colombia",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Lima",
+    "country": "Peru",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "GASTRONOMY",
+      "NATURE"
+    ],
+    "subcategories": [
+      "HISTORICAL_RUINS",
+      "DAY_TRIP",
+      "MARINE_RESERVE",
+      "FOOD_CAPITAL",
+      "EXTREME_SPORTS"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "GROUP_TOUR",
+      "SOLO",
+      "ADVENTURE"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Cusco",
+    "country": "Peru",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Machu Picchu",
+    "country": "Peru",
+    "region": "Americas",
+    "tags": [
+      "ADVENTURE",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Santiago",
+    "country": "Chile",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Buenos Aires",
+    "country": "Argentina",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "FOOD_CAPITAL",
+      "PERFORMING_ARTS",
+      "OLD_TOWN",
+      "WINE_REGION"
+    ],
+    "traveler_profiles": [
+      "EXPAT",
+      "GROUP_TOUR",
+      "SOLO"
+    ]
+  },
+  {
+    "name": "Bariloche",
+    "country": "Argentina",
+    "region": "Americas",
+    "tags": [
+      "ADVENTURE",
+      "SPORTS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Mendoza",
+    "country": "Argentina",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Sao Paulo",
+    "country": "Brazil",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT",
+      "VFR",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "FOOD_CAPITAL",
+      "MUSIC_SCENE",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "BLEISURE"
+    ]
+  },
+  {
+    "name": "Rio de Janeiro",
+    "country": "Brazil",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "NATURE",
+      "LEISURE"
+    ],
+    "subcategories": [
+      "LANDMARK_TOUR",
+      "NATIONAL_PARK",
+      "PERFORMING_ARTS",
+      "MARINE_RESERVE",
+      "ECO_TOURISM"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "GROUP_TOUR",
+      "SOLO",
+      "ADVENTURE"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Brasilia",
+    "country": "Brazil",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT"
+    ]
+  },
+  {
+    "name": "Salvador",
+    "country": "Brazil",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Florianopolis",
+    "country": "Brazil",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Cartagena de Indias",
+    "country": "Colombia",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Quito",
+    "country": "Ecuador",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Galapagos",
+    "country": "Ecuador",
+    "region": "Americas",
+    "tags": [
+      "ADVENTURE",
+      "LEISURE",
+      "SPORTS",
+      "NATURE"
+    ],
+    "subcategories": [
+      "WILDLIFE",
+      "MARINE_RESERVE",
+      "ECO_TOURISM",
+      "DIVING"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR"
+    ]
+  },
+  {
+    "name": "Montevideo",
+    "country": "Uruguay",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Asuncion",
+    "country": "Paraguay",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "La Paz",
+    "country": "Bolivia",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Caracas",
+    "country": "Venezuela",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Panama City",
+    "country": "Panama",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "TRANSIT",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "San Jose CR",
+    "country": "Costa Rica",
+    "region": "Americas",
+    "tags": [
+      "ADVENTURE",
+      "LEISURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Guatemala City",
+    "country": "Guatemala",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Managua",
+    "country": "Nicaragua",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Tegucigalpa",
+    "country": "Honduras",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "San Salvador",
+    "country": "El Salvador",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Port-au-Prince",
+    "country": "Haiti",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Santo Domingo",
+    "country": "Dominican Republic",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "San Juan",
+    "country": "Puerto Rico",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Nassau",
+    "country": "Bahamas",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Punta Cana",
+    "country": "Dominican Republic",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Kingston",
+    "country": "Jamaica",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Bridgetown",
+    "country": "Barbados",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Cairo",
+    "country": "Egypt",
+    "region": "Africa",
+    "tags": [
+      "CULTURAL",
+      "HISTORICAL",
+      "RELIGIOUS",
+      "ADVENTURE"
+    ],
+    "subcategories": [
+      "UNESCO_SITE",
+      "HISTORICAL_RUINS",
+      "DESERT_EXPEDITION",
+      "RIVER_CRUISE",
+      "LOCAL_CUISINE"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "BACKPACKER",
+      "SOLO",
+      "PILGRIMAGE"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Alexandria",
+    "country": "Egypt",
+    "region": "Africa",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Luxor",
+    "country": "Egypt",
+    "region": "Africa",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Sharm el-Sheikh",
+    "country": "Egypt",
+    "region": "Africa",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Hurghada",
+    "country": "Egypt",
+    "region": "Africa",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Lagos",
+    "country": "Nigeria",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT"
+    ]
+  },
+  {
+    "name": "Abuja",
+    "country": "Nigeria",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Nairobi",
+    "country": "Kenya",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "ADVENTURE",
+      "CULTURAL",
+      "EDUCATION"
+    ],
+    "subcategories": [
+      "STARTUP_HUB",
+      "SAFARI",
+      "UNIVERSITY_CITY"
+    ],
+    "traveler_profiles": [
+      "BLEISURE",
+      "EXPAT",
+      "STUDENT"
+    ]
+  },
+  {
+    "name": "Mombasa",
+    "country": "Kenya",
+    "region": "Africa",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Dar es Salaam",
+    "country": "Tanzania",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Zanzibar",
+    "country": "Tanzania",
+    "region": "Africa",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "CULTURAL",
+      "NATURE"
+    ],
+    "subcategories": [
+      "BEACH_RESORT",
+      "MARINE_RESERVE",
+      "DIVING",
+      "OLD_TOWN"
+    ],
+    "traveler_profiles": [
+      "SOLO",
+      "GROUP_TOUR",
+      "BACKPACKER"
+    ]
+  },
+  {
+    "name": "Kilimanjaro",
+    "country": "Tanzania",
+    "region": "Africa",
+    "tags": [
+      "ADVENTURE",
+      "SPORTS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Johannesburg",
+    "country": "South Africa",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT"
+    ]
+  },
+  {
+    "name": "Cape Town",
+    "country": "South Africa",
+    "region": "Africa",
+    "tags": [
+      "NATURE",
+      "ADVENTURE",
+      "LEISURE"
+    ],
+    "subcategories": [
+      "NATIONAL_PARK",
+      "WILDLIFE",
+      "MARINE_RESERVE",
+      "ECO_TOURISM"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "BACKPACKER",
+      "LUXURY"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Durban",
+    "country": "South Africa",
+    "region": "Africa",
+    "tags": [
+      "LEISURE",
+      "BUSINESS",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Pretoria",
+    "country": "South Africa",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Accra",
+    "country": "Ghana",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Dakar",
+    "country": "Senegal",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Abidjan",
+    "country": "Ivory Coast",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Addis Ababa",
+    "country": "Ethiopia",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT"
+    ],
+    "subcategories": [
+      "MEGA_AIR_HUB",
+      "DIPLOMATIC_HUB"
+    ],
+    "traveler_profiles": [
+      "BLEISURE",
+      "EXPAT"
+    ]
+  },
+  {
+    "name": "Casablanca",
+    "country": "Morocco",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE",
+      "VFR"
+    ],
+    "subcategories": [
+      "FINANCE_HUB",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "VFR",
+      "EXPAT",
+      "BLEISURE"
+    ]
+  },
+  {
+    "name": "Marrakech",
+    "country": "Morocco",
+    "region": "Africa",
+    "tags": [
+      "ADVENTURE",
+      "CULTURAL",
+      "NATURE",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "DESERT_EXPEDITION",
+      "OLD_TOWN",
+      "LOCAL_CUISINE",
+      "ECO_TOURISM"
+    ],
+    "traveler_profiles": [
+      "GROUP_TOUR",
+      "SOLO",
+      "LUXURY"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Fez",
+    "country": "Morocco",
+    "region": "Africa",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Rabat",
+    "country": "Morocco",
+    "region": "Africa",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Tunis",
+    "country": "Tunisia",
+    "region": "Africa",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Algiers",
+    "country": "Algeria",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Tripoli",
+    "country": "Libya",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Kampala",
+    "country": "Uganda",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Kigali",
+    "country": "Rwanda",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Luanda",
+    "country": "Angola",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Maputo",
+    "country": "Mozambique",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Harare",
+    "country": "Zimbabwe",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Lusaka",
+    "country": "Zambia",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Gaborone",
+    "country": "Botswana",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Windhoek",
+    "country": "Namibia",
+    "region": "Africa",
+    "tags": [
+      "ADVENTURE",
+      "LEISURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Antananarivo",
+    "country": "Madagascar",
+    "region": "Africa",
+    "tags": [
+      "ADVENTURE",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Port Louis",
+    "country": "Mauritius",
+    "region": "Africa",
+    "tags": [
+      "LEISURE",
+      "BUSINESS",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Seychelles Victoria",
+    "country": "Seychelles",
+    "region": "Africa",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Djibouti City",
+    "country": "Djibouti",
+    "region": "Africa",
+    "tags": [
+      "TRANSIT",
+      "BUSINESS",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Khartoum",
+    "country": "Sudan",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Bamako",
+    "country": "Mali",
+    "region": "Africa",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Freetown",
+    "country": "Sierra Leone",
+    "region": "Africa",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Conakry",
+    "country": "Guinea",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Yaounde",
+    "country": "Cameroon",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Douala",
+    "country": "Cameroon",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT"
+    ]
+  },
+  {
+    "name": "Ouagadougou",
+    "country": "Burkina Faso",
+    "region": "Africa",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Lome",
+    "country": "Togo",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Cotonou",
+    "country": "Benin",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Libreville",
+    "country": "Gabon",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Brazzaville",
+    "country": "Republic of Congo",
+    "region": "Africa",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Sydney",
+    "country": "Australia",
+    "region": "Oceania",
+    "tags": [
+      "LEISURE",
+      "BUSINESS",
+      "CULTURAL",
+      "VFR",
+      "EDUCATION",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "UNIVERSITY_CITY",
+      "BEACH_RESORT",
+      "FOOD_CAPITAL",
+      "PORT_OF_CALL",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "VFR",
+      "EXPAT",
+      "BLEISURE",
+      "CRUISE"
+    ]
+  },
+  {
+    "name": "Melbourne",
+    "country": "Australia",
+    "region": "Oceania",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE",
+      "VFR",
+      "EDUCATION",
+      "GASTRONOMY"
+    ],
+    "subcategories": [
+      "UNIVERSITY_CITY",
+      "FOOD_CAPITAL",
+      "MUSIC_SCENE",
+      "DIASPORA_HUB"
+    ],
+    "traveler_profiles": [
+      "STUDENT",
+      "VFR",
+      "EXPAT",
+      "SOLO"
+    ]
+  },
+  {
+    "name": "Brisbane",
+    "country": "Australia",
+    "region": "Oceania",
+    "tags": [
+      "LEISURE",
+      "BUSINESS",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Perth",
+    "country": "Australia",
+    "region": "Oceania",
+    "tags": [
+      "BUSINESS",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Adelaide",
+    "country": "Australia",
+    "region": "Oceania",
+    "tags": [
+      "LEISURE",
+      "BUSINESS",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Gold Coast",
+    "country": "Australia",
+    "region": "Oceania",
+    "tags": [
+      "LEISURE",
+      "SPORTS",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Cairns",
+    "country": "Australia",
+    "region": "Oceania",
+    "tags": [
+      "ADVENTURE",
+      "LEISURE",
+      "SPORTS",
+      "NATURE"
+    ],
+    "subcategories": [
+      "MARINE_RESERVE",
+      "ECO_TOURISM",
+      "NATIONAL_PARK",
+      "DIVING"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "SOLO",
+      "GROUP_TOUR"
+    ]
+  },
+  {
+    "name": "Darwin",
+    "country": "Australia",
+    "region": "Oceania",
+    "tags": [
+      "ADVENTURE",
+      "LEISURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Uluru",
+    "country": "Australia",
+    "region": "Oceania",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Great Barrier Reef",
+    "country": "Australia",
+    "region": "Oceania",
+    "tags": [
+      "ADVENTURE",
+      "SPORTS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Auckland",
+    "country": "New Zealand",
+    "region": "Oceania",
+    "tags": [
+      "NATURE",
+      "ADVENTURE",
+      "CULTURAL",
+      "LEISURE"
+    ],
+    "subcategories": [
+      "MARINE_RESERVE",
+      "FILM_LOCATION",
+      "NATIONAL_PARK",
+      "WILDLIFE",
+      "ECO_TOURISM"
+    ],
+    "traveler_profiles": [
+      "ADVENTURE",
+      "FAMILY",
+      "GROUP_TOUR",
+      "BACKPACKER"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Wellington",
+    "country": "New Zealand",
+    "region": "Oceania",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Christchurch",
+    "country": "New Zealand",
+    "region": "Oceania",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Queenstown",
+    "country": "New Zealand",
+    "region": "Oceania",
+    "tags": [
+      "ADVENTURE",
+      "SPORTS",
+      "LEISURE"
+    ],
+    "subcategories": [
+      "EXTREME_SPORTS",
+      "TREKKING",
+      "FILM_LOCATION",
+      "MARINE_RESERVE"
+    ],
+    "traveler_profiles": [
+      "BACKPACKER",
+      "SOLO",
+      "GROUP_TOUR"
+    ],
+    "_data_source": "booking.com/attractions"
+  },
+  {
+    "name": "Rotorua",
+    "country": "New Zealand",
+    "region": "Oceania",
+    "tags": [
+      "ADVENTURE",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Suva",
+    "country": "Fiji",
+    "region": "Oceania",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Nadi",
+    "country": "Fiji",
+    "region": "Oceania",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Bora Bora",
+    "country": "French Polynesia",
+    "region": "Oceania",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Papeete",
+    "country": "French Polynesia",
+    "region": "Oceania",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Port Vila",
+    "country": "Vanuatu",
+    "region": "Oceania",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Apia",
+    "country": "Samoa",
+    "region": "Oceania",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Nuku'alofa",
+    "country": "Tonga",
+    "region": "Oceania",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Port Moresby",
+    "country": "Papua New Guinea",
+    "region": "Oceania",
+    "tags": [
+      "BUSINESS",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Rochester",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "MEDICAL",
+      "BUSINESS",
+      "CULTURAL"
+    ],
+    "subcategories": [
+      "MEDICAL_TOURISM",
+      "ONCOLOGY_CENTER",
+      "CARDIAC_SURGERY"
+    ],
+    "traveler_profiles": [
+      "MEDICAL_TRAVELER"
+    ]
+  },
+  {
+    "name": "Cleveland",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "MEDICAL",
+      "BUSINESS",
+      "CULTURAL"
+    ],
+    "subcategories": [
+      "MEDICAL_TOURISM",
+      "CARDIAC_SURGERY",
+      "ONCOLOGY_CENTER"
+    ],
+    "traveler_profiles": [
+      "MEDICAL_TRAVELER"
+    ]
+  },
+  {
+    "name": "Baltimore",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "MEDICAL",
+      "BUSINESS",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Bangalore",
+    "country": "India",
+    "region": "Asia",
+    "tags": [
+      "MEDICAL",
+      "BUSINESS",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Vellore",
+    "country": "India",
+    "region": "Asia",
+    "tags": [
+      "MEDICAL",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Bumrungrad",
+    "country": "Thailand",
+    "region": "Asia",
+    "tags": [
+      "MEDICAL",
+      "LEISURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Brno",
+    "country": "Czech Republic",
+    "region": "Europe",
+    "tags": [
+      "MEDICAL",
+      "CULTURAL",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Wiesbaden",
+    "country": "Germany",
+    "region": "Europe",
+    "tags": [
+      "MEDICAL",
+      "LEISURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Baden-Baden",
+    "country": "Germany",
+    "region": "Europe",
+    "tags": [
+      "MEDICAL",
+      "LEISURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Kuala Lumpur Medical",
+    "country": "Malaysia",
+    "region": "Asia",
+    "tags": [
+      "MEDICAL",
+      "BUSINESS",
+      "TRANSIT"
+    ]
+  },
+  {
+    "name": "Taipei Medical",
+    "country": "Taiwan",
+    "region": "Asia",
+    "tags": [
+      "MEDICAL",
+      "BUSINESS",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Seoul Medical",
+    "country": "South Korea",
+    "region": "Asia",
+    "tags": [
+      "MEDICAL",
+      "BUSINESS",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Budapest Medical",
+    "country": "Hungary",
+    "region": "Europe",
+    "tags": [
+      "MEDICAL",
+      "LEISURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Lodz",
+    "country": "Poland",
+    "region": "Europe",
+    "tags": [
+      "MEDICAL",
+      "BUSINESS",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Gdynia",
+    "country": "Poland",
+    "region": "Europe",
+    "tags": [
+      "MEDICAL",
+      "LEISURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Nuremberg",
+    "country": "Germany",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Dresden",
+    "country": "Germany",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Leipzig",
+    "country": "Germany",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Dortmund",
+    "country": "Germany",
+    "region": "Europe",
+    "tags": [
+      "SPORTS",
+      "BUSINESS",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Nantes",
+    "country": "France",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Toulouse",
+    "country": "France",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Montpellier",
+    "country": "France",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Poznan",
+    "country": "Poland",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Catania",
+    "country": "Italy",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Bologna",
+    "country": "Italy",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Bari",
+    "country": "Italy",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Genoa",
+    "country": "Italy",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT"
+    ]
+  },
+  {
+    "name": "Verona",
+    "country": "Italy",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Pisa",
+    "country": "Italy",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Algarve",
+    "country": "Portugal",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "SPORTS",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Funchal",
+    "country": "Portugal",
+    "region": "Europe",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Ponta Delgada",
+    "country": "Portugal",
+    "region": "Europe",
+    "tags": [
+      "ADVENTURE",
+      "LEISURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Eindhoven",
+    "country": "Netherlands",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Cork",
+    "country": "Ireland",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Galway",
+    "country": "Ireland",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Bergen",
+    "country": "Norway",
+    "region": "Europe",
+    "tags": [
+      "ADVENTURE",
+      "LEISURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Trondheim",
+    "country": "Norway",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Gothenburg",
+    "country": "Sweden",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Malmo",
+    "country": "Sweden",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Turku",
+    "country": "Finland",
+    "region": "Europe",
+    "tags": [
+      "CULTURAL",
+      "LEISURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Tampere",
+    "country": "Finland",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Oulu",
+    "country": "Finland",
+    "region": "Europe",
+    "tags": [
+      "BUSINESS",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Rovaniemi",
+    "country": "Finland",
+    "region": "Europe",
+    "tags": [
+      "ADVENTURE",
+      "LEISURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Nanjing",
+    "country": "China",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Tianjin",
+    "country": "China",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "TRANSIT"
+    ]
+  },
+  {
+    "name": "Wuhan",
+    "country": "China",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Qingdao",
+    "country": "China",
+    "region": "Asia",
+    "tags": [
+      "BUSINESS",
+      "LEISURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Pattaya Beach",
+    "country": "Thailand",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "SPORTS",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Koh Samui",
+    "country": "Thailand",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Nha Trang",
+    "country": "Vietnam",
+    "region": "Asia",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "SPORTS"
+    ]
+  },
+  {
+    "name": "Luang Prabang",
+    "country": "Laos",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Mandalay",
+    "country": "Myanmar",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "RELIGIOUS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Bagan",
+    "country": "Myanmar",
+    "region": "Asia",
+    "tags": [
+      "CULTURAL",
+      "RELIGIOUS",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Portland Oregon",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "BUSINESS",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Salt Lake City",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "SPORTS",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Tucson",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "ADVENTURE"
+    ]
+  },
+  {
+    "name": "Albuquerque",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Charlotte",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Raleigh",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Richmond",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Providence",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Hartford",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Buffalo",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "BUSINESS",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Cali",
+    "country": "Colombia",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Barranquilla",
+    "country": "Colombia",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Recife",
+    "country": "Brazil",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "CULTURAL",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Porto Alegre",
+    "country": "Brazil",
+    "region": "Americas",
+    "tags": [
+      "BUSINESS",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Manaus",
+    "country": "Brazil",
+    "region": "Americas",
+    "tags": [
+      "ADVENTURE",
+      "CULTURAL",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Fortaleza",
+    "country": "Brazil",
+    "region": "Americas",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "CULTURAL"
+    ]
+  },
+  {
+    "name": "Belem",
+    "country": "Brazil",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "BUSINESS"
+    ]
+  },
+  {
+    "name": "Arequipa",
+    "country": "Peru",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Trujillo",
+    "country": "Peru",
+    "region": "Americas",
+    "tags": [
+      "CULTURAL",
+      "ADVENTURE",
+      "LEISURE"
+    ]
+  },
+  {
+    "name": "Maldives",
+    "country": "Maldives",
+    "region": "Asia-Pacific",
+    "tags": [
+      "LEISURE",
+      "ADVENTURE",
+      "NATURE"
+    ],
+    "subcategories": [
+      "ISLAND",
+      "DIVING",
+      "ALL_INCLUSIVE",
+      "BEACH_RESORT"
+    ],
+    "traveler_profiles": [
+      "LUXURY",
+      "ROMANTIC",
+      "HONEYMOON",
+      "ADVENTURE"
+    ],
+    "_data_source": "cities_enhanced.json/wikidata+booking"
+  }
+]

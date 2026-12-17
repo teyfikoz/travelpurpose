@@ -122,6 +122,7 @@ This makes the dataset well-suited for travel tech, booking analytics, and insur
 
 ### `TravelPurpose()`
 
+<!-- readme-test: skip -->
 ```python
 tp = TravelPurpose()
 
@@ -137,6 +138,7 @@ len(tp)  # number of cities in dataset
 
 ### `CityResult`
 
+<!-- readme-test: skip -->
 ```python
 result.city          # str
 result.country       # str

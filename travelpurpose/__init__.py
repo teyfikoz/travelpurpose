@@ -12,11 +12,11 @@ Zero required dependencies — TravelPurpose OOP API uses only stdlib.
 Optional heavy API (predict_purpose / load) requires: pandas.
 """
 
-__version__ = "3.0.1"
+__version__ = "3.1.0"
 __author__ = "Travel Purpose Contributors"
 
 # ── Zero-dependency OOP API (always available) ────────────────────────────────
-from travelpurpose.api import TravelPurpose, CityResult  # noqa: F401
+from travelpurpose.api import UNKNOWN_CATEGORY, CityResult, TravelPurpose  # noqa: F401
 
 # ── Optional: pandas-based legacy classifier ─────────────────────────────────
 try:
@@ -45,6 +45,7 @@ except ImportError:
     ExplainabilityEngine = CityFingerprint = SyntheticCityEngine = SyntheticCityConfig = TemporalEngine = None  # type: ignore[assignment,misc]
 
 __all__ = [
+    "UNKNOWN_CATEGORY",
     # OOP API — zero deps, always works
     "TravelPurpose",
     "CityResult",

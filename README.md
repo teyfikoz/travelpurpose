@@ -38,10 +38,11 @@ medina = tp.classify("Medina")
 print(medina.primary_tag)    # RELIGIOUS
 print(medina.is_religious()) # True
 
-# Unknown cities are NOT errors: check is_known before counting segments
+# Unknown cities return UNKNOWN (no exception, no fake tag)
 unknown = tp.classify("Atlantis")
 print(unknown.is_known)     # False
-print(unknown.primary_tag)  # BUSINESS  (fallback value, not a real classification)
+print(unknown.primary_tag)  # UNKNOWN
+print(unknown.tags)         # []
 
 # Search by tag (a city matches every tag it carries, not only its primary one)
 leisure_cities = tp.search("LEISURE")
@@ -59,8 +60,8 @@ print(len(tp))                      # 426
 ```
 
 > **Integration note:** `classify()` never raises for an unrecognized city. It returns
-> `is_known=False` with a fallback `BUSINESS` tag. Filter on `result.is_known` before
-> aggregating, or unknown inputs will inflate your BUSINESS segment.
+> `is_known=False`, `primary_tag == "UNKNOWN"` and an empty tag list, so unknown inputs
+> never leak into a real segment. (Before 3.1.0 they were reported as `BUSINESS`.)
 
 ## Travel Purpose Tags
 
@@ -71,7 +72,7 @@ Counts below are the number of cities carrying each tag (a city can be counted u
 |-----|-------------|-------|
 | `CULTURAL` | Heritage, museums, arts, historic sites | 363 |
 | `LEISURE` | Tourism, vacation, recreation | 338 |
-| `BUSINESS` | Commercial hub, corporate travel | 259 |
+| `BUSINESS` | Commercial hub, corporate travel | 262 |
 | `ADVENTURE` | Outdoor, trekking, diving, extreme sports | 164 |
 | `SPORTS` | Sporting events and stadiums | 50 |
 | `GASTRONOMY` | Food and wine destinations | 47 |
@@ -144,7 +145,7 @@ result.tags          # List[str]  — one or more tags, most relevant first (ali
 result.primary_tag   # str — first tag (alias: primary_category)
 result.subcategories      # List[str]
 result.traveler_profiles  # List[str]
-result.is_known      # bool — False for unrecognized cities (tags are then a BUSINESS fallback)
+result.is_known      # bool — False for unrecognized cities (primary_tag is then "UNKNOWN", tags [])
 result.is_business() → bool
 result.is_leisure()  → bool
 result.is_medical()  → bool

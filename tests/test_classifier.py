@@ -24,7 +24,23 @@ def test_classify_known(tp):
 def test_classify_unknown(tp):
     r = tp.classify("Atlantis")
     assert not r.is_known
-    assert r.primary_tag == "BUSINESS"
+    assert r.primary_tag == "UNKNOWN"
+    assert r.primary_category == "UNKNOWN"
+    assert r.tags == []
+    assert not r.is_business()
+    assert r.to_dict()["primary_tag"] == "UNKNOWN"
+
+
+def test_unknown_not_counted_in_segments(tp):
+    from collections import Counter
+    seg = Counter(tp.classify(c).primary_tag for c in ["Frankfurt", "Atlantis", "Gotham"])
+    assert seg["BUSINESS"] == 1 and seg["UNKNOWN"] == 2
+
+
+def test_enrichment_tags_are_mapped(tp):
+    # BLEISURE/ARTS etc. used to be silently dropped
+    assert "BUSINESS" in tp.classify("Milan").tags
+    assert "CULTURAL" in tp.classify("Madrid").tags
 
 
 def test_case_insensitive(tp):

@@ -28,3 +28,14 @@ def test_readme_quick_start_outputs_match():
         assert actual == expected, f"README: {m['expr']} -> {actual!r}, documented {expected!r}"
         checked += 1
     assert checked >= 10
+
+
+def test_readme_tag_table_and_regions_match_stats():
+    from travelpurpose import TravelPurpose
+
+    stats = TravelPurpose().stats()
+    text = README.read_text(encoding="utf-8")
+    for tag, count in stats["tags"].items():
+        assert re.search(rf"\| `{tag}` \|[^|]*\| {count} \|", text), f"tag table: {tag} should be {count}"
+    for region, count in stats["regions"].items():
+        assert re.search(rf"\*\*{re.escape(region)}\*\*: {count} cit", text), f"regions: {region} should be {count}"

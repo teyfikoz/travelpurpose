@@ -202,6 +202,14 @@ _CATEGORY_TO_TAG: dict[str, str] = {
     "VFR":                    "VFR",
     "Gastronomy":             "GASTRONOMY",
     "Nature":                 "NATURE",
+    # finer-grained tags from Booking.com enrichment → nearest Level-1 category
+    "ARTS":                   "CULTURAL",
+    "HISTORICAL":             "CULTURAL",
+    "DESIGN":                 "CULTURAL",
+    "ECO":                    "NATURE",
+    "ROMANTIC":               "LEISURE",
+    "LUXURY":                 "LEISURE",
+    "BLEISURE":               "BUSINESS",
     # already-uppercase passthrough
     **{c: c for c in MAIN_CATEGORIES},
 }
@@ -288,6 +296,7 @@ _SUBCAT_MAP: dict[str, str] = {
 }
 
 _DEFAULT_CATEGORY = "BUSINESS"
+UNKNOWN_CATEGORY = "UNKNOWN"   # returned for cities not in the dataset
 
 
 def _normalise(text: str) -> str:
@@ -336,6 +345,8 @@ class CityResult:
 
     @property
     def primary_category(self) -> str:
+        if not self.is_known:
+            return UNKNOWN_CATEGORY
         return self.categories[0] if self.categories else _DEFAULT_CATEGORY
 
     # ── boolean helpers ───────────────────────────────────────────────────────
@@ -396,7 +407,7 @@ def _build_unknown(city_name: str) -> CityResult:
         city=city_name,
         country="Unknown",
         region="Unknown",
-        categories=[_DEFAULT_CATEGORY],
+        categories=[],
         is_known=False,
     )
 

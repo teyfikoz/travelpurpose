@@ -111,6 +111,26 @@ def search_by_subcategory(subcategory: str, limit: int = 20) -> dict:
         return {"error": str(exc)}
 
 
+@mcp.tool()
+def vfr_signal(origin_country: str, destination: str) -> dict:
+    """
+    Visiting-friends-and-relatives (VFR) likelihood between a traveler's country and a destination.
+
+    Uses UN DESA International Migrant Stock 2024 (country-level diaspora counts, no personal data).
+
+    Args:
+        origin_country: Traveler's country of residence, e.g. "Germany"
+        destination: Destination city (e.g. "Antalya") or country (e.g. "Turkey")
+
+    Returns:
+        Diaspora counts in both directions and level HIGH/MEDIUM/LOW/NONE/DOMESTIC/UNKNOWN
+    """
+    try:
+        return _tp.vfr_signal(origin_country, destination)
+    except Exception as exc:
+        return {"error": str(exc)}
+
+
 def main() -> None:
     mcp.run(transport="stdio")
 

@@ -610,6 +610,23 @@ class TravelPurpose:
         """Alias for all_categories() — backward compatibility."""
         return self.all_categories()
 
+    # ── VFR / diaspora ────────────────────────────────────────────────────────
+
+    def vfr_signal(self, origin_country: str, destination: str) -> dict:
+        """Diaspora ties between a traveler's country and a destination city or country.
+
+        Based on UN DESA International Migrant Stock 2024 (country-level aggregates only).
+        A city is resolved to its country; anything else is treated as a country name.
+        Returns a dict with ``level`` in HIGH / MEDIUM / LOW / NONE / DOMESTIC / UNKNOWN.
+        """
+        from travelpurpose.diaspora import vfr_signal
+
+        city = self.classify(destination)
+        country = city.country if city.is_known else destination
+        result = vfr_signal(origin_country, country)
+        result["destination_city"] = city.city if city.is_known else None
+        return result
+
     # ── stats ─────────────────────────────────────────────────────────────────
 
     def stats(self) -> dict:

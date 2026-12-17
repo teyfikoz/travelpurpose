@@ -102,3 +102,21 @@ def test_boolean_helpers(tp):
 def test_repr(tp):
     assert "TravelPurpose" in repr(tp)
     assert str(len(tp)) in repr(tp)
+
+
+def test_vfr_signal_city_and_country(tp):
+    r = tp.vfr_signal("Germany", "Antalya")
+    assert r["destination_country"] == "Turkey" and r["destination_city"] == "Antalya"
+    assert r["destination_born_in_origin"] > 1_000_000
+    assert r["level"] == "HIGH"
+    assert tp.vfr_signal("Germany", "Turkey")["level"] == "HIGH"
+
+
+def test_vfr_signal_edge_cases(tp):
+    assert tp.vfr_signal("France", "Paris")["level"] == "DOMESTIC"
+    assert tp.vfr_signal("Narnia", "Paris")["level"] == "UNKNOWN"
+    assert tp.vfr_signal("Japan", "Iceland")["level"] == "NONE"
+    # every dataset country maps to a UN DESA code
+    from travelpurpose.diaspora import country_code
+    missing = {c.country for c in tp.search_by_region("") if country_code(c.country) is None}
+    assert not missing, missing

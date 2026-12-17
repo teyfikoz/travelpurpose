@@ -1,6 +1,6 @@
 # TravelPurpose
 
-**City travel purpose classification** — instantly know whether a destination is primarily a BUSINESS, LEISURE, MEDICAL, RELIGIOUS, CRUISE or SECONDHOME city. Covers 417 destinations across Europe, Asia, Americas, Africa and the Middle East. Zero dependencies.
+**City travel purpose classification** — instantly know why people travel to a destination: BUSINESS, LEISURE, CULTURAL, MEDICAL, RELIGIOUS, VFR and more. Covers 426 destinations across Europe, Asia, the Americas, Africa and Oceania. Zero dependencies.
 
 [![PyPI version](https://badge.fury.io/py/travelpurpose.svg)](https://pypi.org/project/travelpurpose/)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/)
@@ -20,10 +20,10 @@ from travelpurpose import TravelPurpose
 
 tp = TravelPurpose()
 
-# Classify a single city
+# Classify a single city (case- and diacritic-insensitive: "İzmir" == "Izmir")
 result = tp.classify("Antalya")
 print(result.primary_tag)   # LEISURE
-print(result.tags)          # ['LEISURE']
+print(result.tags)          # ['LEISURE', 'ADVENTURE', 'CULTURAL']
 print(result.country)       # Turkey
 print(result.region)        # Europe
 print(result.is_leisure())  # True
@@ -34,53 +34,78 @@ print(biz.primary_tag)      # BUSINESS
 print(biz.is_business())    # True
 
 # A religious destination
-mecca = tp.classify("Medina")
-print(mecca.primary_tag)    # RELIGIOUS
-print(mecca.is_religious()) # True
+medina = tp.classify("Medina")
+print(medina.primary_tag)    # RELIGIOUS
+print(medina.is_religious()) # True
 
-# Search by tag
+# Unknown cities are NOT errors: check is_known before counting segments
+unknown = tp.classify("Atlantis")
+print(unknown.is_known)     # False
+print(unknown.primary_tag)  # BUSINESS  (fallback value, not a real classification)
+
+# Search by tag (a city matches every tag it carries, not only its primary one)
 leisure_cities = tp.search("LEISURE")
-print(len(leisure_cities))  # 123
+print(len(leisure_cities))  # 338
 
 # Search by region
 africa = tp.search_by_region("Africa")
-print(len(africa))          # 61
+print(len(africa))          # 50
 
 # Dataset statistics
 stats = tp.stats()
-# {'total_cities': 417, 'tags': {'BUSINESS': 249, 'LEISURE': 123, ...}, ...}
-print(len(tp))              # 417
+print(stats["total_cities"])        # 426
+print(stats["tags"]["LEISURE"])     # 338
+print(len(tp))                      # 426
 ```
+
+> **Integration note:** `classify()` never raises for an unrecognized city. It returns
+> `is_known=False` with a fallback `BUSINESS` tag. Filter on `result.is_known` before
+> aggregating, or unknown inputs will inflate your BUSINESS segment.
 
 ## Travel Purpose Tags
 
-| Tag | Description | Count |
-|-----|-------------|-------|
-| `BUSINESS` | Commercial hub, corporate travel | 249 |
-| `LEISURE` | Tourism, vacation, recreation | 123 |
-| `SECONDHOME` | Expat communities, retirement, long stays | 31 |
-| `RELIGIOUS` | Pilgrim destinations, holy sites | 7 |
-| `MEDICAL` | Medical tourism, healthcare travel | 3 |
-| `CRUISE` | Cruise port destinations | 2 |
-| `SEAMAN` | Maritime crew destinations | 2 |
+Each city carries **one or more** tags, ordered by relevance. The first is `primary_tag`.
+Counts below are the number of cities carrying each tag (a city can be counted under several tags).
 
-Each city carries exactly one primary tag reflecting its dominant travel purpose in the dataset.
+| Tag | Description | Cities |
+|-----|-------------|-------|
+| `CULTURAL` | Heritage, museums, arts, historic sites | 363 |
+| `LEISURE` | Tourism, vacation, recreation | 338 |
+| `BUSINESS` | Commercial hub, corporate travel | 259 |
+| `ADVENTURE` | Outdoor, trekking, diving, extreme sports | 164 |
+| `SPORTS` | Sporting events and stadiums | 50 |
+| `GASTRONOMY` | Food and wine destinations | 47 |
+| `TRANSIT` | Air-hub transfers and stopovers | 40 |
+| `VFR` | Visiting friends and relatives, diaspora | 33 |
+| `MEDICAL` | Medical tourism, healthcare travel | 28 |
+| `EDUCATION` | University cities, student travel | 21 |
+| `NATURE` | National parks, wildlife, landscapes | 17 |
+| `RELIGIOUS` | Pilgrimage, holy sites | 14 |
+| `NIGHTLIFE` | Clubs, bars, party destinations | 13 |
+
+Cities also carry Level-2 `subcategories` (e.g. `FINANCE_HUB`, `BEACH_RESORT`, `PILGRIMAGE`)
+and Level-3 `traveler_profiles` (e.g. `BLEISURE`, `EXPAT`, `STUDENT`). See `tp.stats()` for the full breakdown.
 
 ## Regional Coverage
 
-- **Europe**: 163 cities
-- **Asia**: 92 cities
-- **Americas**: 65 cities
-- **Africa**: 61 cities
-- **Middle East**: 36 cities
+- **Europe**: 141 cities
+- **Asia**: 109 cities
+- **Americas**: 102 cities
+- **Africa**: 50 cities
+- **Oceania**: 23 cities
+- **Asia-Pacific**: 1 city
+
+Middle East destinations (e.g. Medina, Dubai) are filed under **Asia**.
+`search_by_region()` matches on substring, so `search_by_region("Asia")` returns 110 cities
+(Asia plus the one Asia-Pacific entry).
 
 ## Data Source
 
 The classification reflects **airline-industry destination taxonomy** — how the aviation sector categorizes cities by the dominant reason passengers fly there. This means some classifications differ from general tourist expectations:
 
-- A city tagged `MEDICAL` has significant medical-tourism traffic in airline data (e.g. Istanbul, Ankara)
-- A city tagged `SECONDHOME` has high long-stay/expat passenger volume (e.g. Paris, Frankfurt, Hamburg)
-- `BUSINESS` covers commercial hubs where corporate travel dominates
+- Istanbul's primary tag is `CULTURAL`, but it also carries `BUSINESS`, `TRANSIT` and `MEDICAL` (hair-transplant and medical-tourism traffic)
+- Paris is primarily `LEISURE`, with `CULTURAL`, `BUSINESS`, `VFR` and `GASTRONOMY` alongside
+- `BUSINESS` covers commercial hubs where corporate travel dominates (e.g. Frankfurt)
 
 This makes the dataset well-suited for travel tech, booking analytics, and insurance segmentation where the **aviation-industry perspective** is relevant.
 
@@ -103,7 +128,9 @@ tp.classify(city: str) → CityResult
 tp.search(tag: str) → List[CityResult]
 tp.search_by_region(region: str) → List[CityResult]
 tp.stats() → dict
-tp.all_tags() → List[str]
+tp.all_tags() → List[str]          # alias of all_categories()
+tp.all_subcategories() → List[str]
+tp.all_traveler_profiles() → List[str]
 len(tp)  # number of cities in dataset
 ```
 
@@ -113,13 +140,17 @@ len(tp)  # number of cities in dataset
 result.city          # str
 result.country       # str
 result.region        # str
-result.tags          # List[str]  — one tag per city
-result.primary_tag   # str (dominant purpose)
-result.is_known      # bool (False for unrecognized cities)
+result.tags          # List[str]  — one or more tags, most relevant first (alias: categories)
+result.primary_tag   # str — first tag (alias: primary_category)
+result.subcategories      # List[str]
+result.traveler_profiles  # List[str]
+result.is_known      # bool — False for unrecognized cities (tags are then a BUSINESS fallback)
 result.is_business() → bool
 result.is_leisure()  → bool
 result.is_medical()  → bool
 result.is_religious()→ bool
+result.is_cultural() → bool
+result.is_vfr()      → bool
 result.to_dict()     → dict
 ```
 

@@ -120,6 +120,7 @@ SUBCATEGORY_TAXONOMY: dict[str, list[str]] = {
         "SURFING",
         "SAILING",
         "MARATHON_DESTINATION",
+        "SPORTS_STADIUM",       # 2+ stadiums with 40k+ seats (Wikidata)
     ],
     "RELIGIOUS": [
         "PILGRIMAGE",
@@ -372,6 +373,20 @@ class CityResult:
     def is_religious(self) -> bool:
         return "RELIGIOUS" in self.categories
 
+    @property
+    def evidence(self) -> dict:
+        """Raw Wikidata counts behind evidence-derived tags (empty if none).
+
+        Keys: wikidata_qid, unesco, universities, museums, max_airport_pax,
+        stock_exchanges, big_stadiums, intl_org_hq, beaches, convention_centres.
+        """
+        return dict(self._raw.get("_evidence", {}))
+
+    @property
+    def data_source(self) -> str:
+        """Where this city's tags come from ("" = curated without a recorded source)."""
+        return self._raw.get("_data_source", "")
+
     def has_subcategory(self, sub: str) -> bool:
         return sub.upper() in self.subcategories
 
@@ -389,6 +404,8 @@ class CityResult:
             "subcategories": self.subcategories,
             "traveler_profiles": self.traveler_profiles,
             "is_known": self.is_known,
+            "data_source": self.data_source,
+            "evidence": self.evidence,
         }
 
     def __repr__(self) -> str:

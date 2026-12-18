@@ -1,0 +1,2151 @@
+{
+ "London": {
+  "qid": "Q84",
+  "label": "London",
+  "pop": 8799728
+ },
+ "Paris": {
+  "qid": "Q90",
+  "label": "Paris",
+  "pop": 2103778
+ },
+ "Berlin": {
+  "qid": "Q64",
+  "label": "Berlin",
+  "pop": 3700577
+ },
+ "Rome": {
+  "qid": "Q220",
+  "label": "Rome",
+  "pop": 2743851
+ },
+ "Madrid": {
+  "qid": "Q2807",
+  "label": "Madrid",
+  "pop": 3506730
+ },
+ "Barcelona": {
+  "qid": "Q1492",
+  "label": "Barcelona",
+  "pop": 1717247
+ },
+ "Amsterdam": {
+  "qid": "Q727",
+  "label": "Amsterdam",
+  "pop": 921468
+ },
+ "Brussels": {
+  "qid": "Q239",
+  "label": "Brussels",
+  "pop": 195546
+ },
+ "Vienna": {
+  "qid": "Q1741",
+  "label": "Vienna",
+  "pop": 2028289
+ },
+ "Prague": {
+  "qid": "Q1085",
+  "label": "Prague",
+  "pop": 1397880
+ },
+ "Warsaw": {
+  "qid": "Q270",
+  "label": "Warsaw",
+  "pop": 1862402
+ },
+ "Budapest": {
+  "qid": "Q1781",
+  "label": "Budapest",
+  "pop": 1675777
+ },
+ "Stockholm": {
+  "qid": "Q1754",
+  "label": "Stockholm",
+  "pop": 984748
+ },
+ "Copenhagen": {
+  "qid": "Q1748",
+  "label": "Copenhagen",
+  "pop": 667099
+ },
+ "Oslo": {
+  "qid": "Q585",
+  "label": "Oslo",
+  "pop": 717710
+ },
+ "Helsinki": {
+  "qid": "Q1757",
+  "label": "Helsinki",
+  "pop": 694392
+ },
+ "Zurich": {
+  "qid": "Q72",
+  "label": "Zurich",
+  "pop": 440935
+ },
+ "Geneva": {
+  "qid": "Q71",
+  "label": "Geneva",
+  "pop": 211152
+ },
+ "Lisbon": {
+  "qid": "Q597",
+  "label": "Lisbon",
+  "pop": 545796
+ },
+ "Porto": {
+  "qid": "Q36433",
+  "label": "Porto",
+  "pop": 273476
+ },
+ "Athens": {
+  "qid": "Q1524",
+  "label": "Athens",
+  "pop": 643452
+ },
+ "Dublin": {
+  "qid": "Q1761",
+  "label": "Dublin",
+  "pop": 592713
+ },
+ "Edinburgh": {
+  "qid": "Q23436",
+  "label": "Edinburgh",
+  "pop": 488050
+ },
+ "Manchester": {
+  "qid": "Q21525592",
+  "label": "Manchester",
+  "pop": 568996
+ },
+ "Birmingham": {
+  "qid": "Q20986424",
+  "label": "Birmingham",
+  "pop": 1141374
+ },
+ "Glasgow": {
+  "qid": "Q4093",
+  "label": "Glasgow",
+  "pop": 626410
+ },
+ "Frankfurt": {
+  "qid": "Q1794",
+  "label": "Frankfurt",
+  "pop": 760656
+ },
+ "Munich": {
+  "qid": "Q1726",
+  "label": "Munich",
+  "pop": 1505036
+ },
+ "Hamburg": {
+  "qid": "Q1055",
+  "label": "Hamburg",
+  "pop": 1869473
+ },
+ "Cologne": {
+  "qid": "Q365",
+  "label": "Cologne",
+  "pop": 1025523
+ },
+ "Dusseldorf": {
+  "qid": "Q1718",
+  "label": "Düsseldorf",
+  "pop": 619444
+ },
+ "Stuttgart": {
+  "qid": "Q1022",
+  "label": "Stuttgart",
+  "pop": 609365
+ },
+ "Milan": {
+  "qid": "Q490",
+  "label": "Milan",
+  "pop": 1363093
+ },
+ "Venice": {
+  "qid": "Q641",
+  "label": "Venice",
+  "pop": 249881
+ },
+ "Florence": {
+  "qid": "Q2044",
+  "label": "Florence",
+  "pop": 360603
+ },
+ "Naples": {
+  "qid": "Q2634",
+  "label": "Naples",
+  "pop": 901747
+ },
+ "Turin": {
+  "qid": "Q495",
+  "label": "Turin",
+  "pop": 856087
+ },
+ "Palermo": {
+  "qid": "Q2656",
+  "label": "Palermo",
+  "pop": 624618
+ },
+ "Istanbul": {
+  "qid": "Q406",
+  "label": "Istanbul",
+  "pop": 15655924
+ },
+ "Ankara": {
+  "qid": "Q3640",
+  "label": "Ankara",
+  "pop": 5803482
+ },
+ "Izmir": {
+  "qid": "Q35997",
+  "label": "İzmir",
+  "pop": 4493242
+ },
+ "Antalya": {
+  "qid": "Q6487",
+  "label": "Antalya",
+  "pop": 2426356
+ },
+ "Bodrum": {
+  "qid": "Q172267",
+  "label": "Bodrum",
+  "pop": 175000
+ },
+ "Cappadocia": {
+  "qid": "Q217265",
+  "label": "Cappadocia",
+  "pop": 0
+ },
+ "Bruges": {
+  "qid": "Q12994",
+  "label": "Bruges",
+  "pop": 118509
+ },
+ "Ghent": {
+  "qid": "Q1296",
+  "label": "Ghent",
+  "pop": 272657
+ },
+ "Rotterdam": {
+  "qid": "Q34370",
+  "label": "Rotterdam",
+  "pop": 664311
+ },
+ "The Hague": {
+  "qid": "Q36600",
+  "label": "The Hague",
+  "pop": 548320
+ },
+ "Basel": {
+  "qid": "Q78",
+  "label": "Basel",
+  "pop": 176329
+ },
+ "Bern": {
+  "qid": "Q70",
+  "label": "Bern",
+  "pop": 136988
+ },
+ "Interlaken": {
+  "qid": "Q68103",
+  "label": "Interlaken",
+  "pop": 6123
+ },
+ "Zermatt": {
+  "qid": "Q27494",
+  "label": "Zermatt",
+  "pop": 6023
+ },
+ "Monaco": {
+  "qid": "Q235",
+  "label": "Monaco",
+  "pop": 38857
+ },
+ "Nice": {
+  "qid": "Q33959",
+  "label": "Nice",
+  "pop": 357737
+ },
+ "Cannes": {
+  "qid": "Q39984",
+  "label": "Cannes",
+  "pop": 74350
+ },
+ "Lyon": {
+  "qid": "Q456",
+  "label": "Lyon",
+  "pop": 519127
+ },
+ "Marseille": {
+  "qid": "Q23482",
+  "label": "Marseille",
+  "pop": 886040
+ },
+ "Bordeaux": {
+  "qid": "Q1479",
+  "label": "Bordeaux",
+  "pop": 267991
+ },
+ "Strasbourg": {
+  "qid": "Q6602",
+  "label": "Strasbourg",
+  "pop": 293771
+ },
+ "Reykjavik": {
+  "qid": "Q1764",
+  "label": "Reykjavík",
+  "pop": 138772
+ },
+ "Tallinn": {
+  "qid": "Q1770",
+  "label": "Tallinn",
+  "pop": 457572
+ },
+ "Riga": {
+  "qid": "Q1773",
+  "label": "Riga",
+  "pop": 588911
+ },
+ "Vilnius": {
+  "qid": "Q216",
+  "label": "Vilnius",
+  "pop": 619405
+ },
+ "Krakow": {
+  "qid": "Q31487",
+  "label": "Krakow",
+  "pop": 0,
+  "pinned": true
+ },
+ "Gdansk": {
+  "qid": "Q1792",
+  "label": "Gdańsk",
+  "pop": 487834
+ },
+ "Wroclaw": {
+  "qid": "Q1799",
+  "label": "Wrocław",
+  "pop": 673531
+ },
+ "Bratislava": {
+  "qid": "Q1780",
+  "label": "Bratislava",
+  "pop": 480902
+ },
+ "Ljubljana": {
+  "qid": "Q437",
+  "label": "Ljubljana",
+  "pop": 284293
+ },
+ "Zagreb": {
+  "qid": "Q1435",
+  "label": "Zagreb",
+  "pop": 767131
+ },
+ "Split": {
+  "qid": "Q1663",
+  "label": "Split",
+  "pop": 160577
+ },
+ "Dubrovnik": {
+  "qid": "Q1722",
+  "label": "Dubrovnik",
+  "pop": 41562
+ },
+ "Sarajevo": {
+  "qid": "Q11194",
+  "label": "Sarajevo",
+  "pop": 275524
+ },
+ "Belgrade": {
+  "qid": "Q3711",
+  "label": "Belgrade",
+  "pop": 1197714
+ },
+ "Bucharest": {
+  "qid": "Q19660",
+  "label": "Bucharest",
+  "pop": 1716961
+ },
+ "Cluj-Napoca": {
+  "qid": "Q100188",
+  "label": "Cluj-Napoca",
+  "pop": 286598
+ },
+ "Sofia": {
+  "qid": "Q472",
+  "label": "Sofia",
+  "pop": 1213134
+ },
+ "Skopje": {
+  "qid": "Q384",
+  "label": "Skopje",
+  "pop": 422540
+ },
+ "Tirana": {
+  "qid": "Q19689",
+  "label": "Tirana",
+  "pop": 389323
+ },
+ "Podgorica": {
+  "qid": "Q23564",
+  "label": "Podgorica",
+  "pop": 150977
+ },
+ "Kotor": {
+  "qid": "Q171080",
+  "label": "Kotor",
+  "pop": 562
+ },
+ "Valletta": {
+  "qid": "Q23800",
+  "label": "Valletta",
+  "pop": 5197
+ },
+ "Nicosia": {
+  "qid": "Q3856",
+  "label": "Nicosia",
+  "pop": 56848
+ },
+ "Limassol": {
+  "qid": "Q185632",
+  "label": "Limassol",
+  "pop": 107970
+ },
+ "Thessaloniki": {
+  "qid": "Q17151",
+  "label": "Thessaloniki",
+  "pop": 309617
+ },
+ "Santorini": {
+  "qid": "Q129296",
+  "label": "Santorini",
+  "pop": 17430
+ },
+ "Mykonos": {
+  "qid": "Q190210",
+  "label": "Mykonos",
+  "pop": 10134
+ },
+ "Heraklion": {
+  "qid": "Q160544",
+  "label": "Heraklion",
+  "pop": 145440
+ },
+ "Innsbruck": {
+  "qid": "Q1735",
+  "label": "Innsbruck",
+  "pop": 132499
+ },
+ "Salzburg": {
+  "qid": "Q34713",
+  "label": "Salzburg",
+  "pop": 0,
+  "pinned": true
+ },
+ "Graz": {
+  "qid": "Q13298",
+  "label": "Graz",
+  "pop": 306971
+ },
+ "Kiev": {
+  "qid": "Q1899",
+  "label": "Kyiv",
+  "pop": 2952301
+ },
+ "Lviv": {
+  "qid": "Q36036",
+  "label": "Lviv",
+  "pop": 717273
+ },
+ "Minsk": {
+  "qid": "Q2280",
+  "label": "Minsk",
+  "pop": 1995091
+ },
+ "Chisinau": {
+  "qid": "Q21197",
+  "label": "Chișinău",
+  "pop": 567038
+ },
+ "Tbilisi": {
+  "qid": "Q994",
+  "label": "Tbilisi",
+  "pop": 1331485
+ },
+ "Yerevan": {
+  "qid": "Q1953",
+  "label": "Yerevan",
+  "pop": 1106300
+ },
+ "Baku": {
+  "qid": "Q9248",
+  "label": "Baku",
+  "pop": 2300500
+ },
+ "Moscow": {
+  "qid": "Q649",
+  "label": "Moscow",
+  "pop": 13274285
+ },
+ "Saint Petersburg": {
+  "qid": "Q656",
+  "label": "Saint Petersburg",
+  "pop": 5652922
+ },
+ "Kazan": {
+  "qid": "Q900",
+  "label": "Kazan",
+  "pop": 1329825
+ },
+ "Novosibirsk": {
+  "qid": "Q883",
+  "label": "Novosibirsk",
+  "pop": 1637266
+ },
+ "Seville": {
+  "qid": "Q8717",
+  "label": "Seville",
+  "pop": 689423
+ },
+ "Valencia": {
+  "qid": "Q8818",
+  "label": "Valencia",
+  "pop": 840792
+ },
+ "Bilbao": {
+  "qid": "Q8692",
+  "label": "Bilbao",
+  "pop": 351124
+ },
+ "Malaga": {
+  "qid": "Q8851",
+  "label": "Málaga",
+  "pop": 599063
+ },
+ "Ibiza": {
+  "qid": "Q52631",
+  "label": "Ibiza",
+  "pop": 161485
+ },
+ "Palma": {
+  "qid": "Q8826",
+  "label": "Palma de Mallorca",
+  "pop": 434786
+ },
+ "Alicante": {
+  "qid": "Q11959",
+  "label": "Alicante",
+  "pop": 366221
+ },
+ "Tenerife": {
+  "qid": "Q40846",
+  "label": "Tenerife",
+  "pop": 955063
+ },
+ "Gran Canaria": {
+  "qid": "Q178925",
+  "label": "Gran Canaria",
+  "pop": 863943
+ },
+ "Tokyo": {
+  "qid": "Q1490",
+  "label": "Tokyo",
+  "pop": 14264798
+ },
+ "Osaka": {
+  "qid": "Q35765",
+  "label": "Osaka",
+  "pop": 2751862
+ },
+ "Kyoto": {
+  "qid": "Q34600",
+  "label": "Kyoto",
+  "pop": 1463723
+ },
+ "Hiroshima": {
+  "qid": "Q34664",
+  "label": "Hiroshima",
+  "pop": 1198021
+ },
+ "Sapporo": {
+  "qid": "Q37951",
+  "label": "Sapporo",
+  "pop": 1959313
+ },
+ "Fukuoka": {
+  "qid": "Q26600",
+  "label": "Fukuoka",
+  "pop": 1603043
+ },
+ "Seoul": {
+  "qid": "Q8684",
+  "label": "Seoul",
+  "pop": 9668465
+ },
+ "Busan": {
+  "qid": "Q16520",
+  "label": "Busan",
+  "pop": 3453198
+ },
+ "Jeju": {
+  "qid": "Q42142",
+  "label": "Jeju",
+  "pop": 698358
+ },
+ "Beijing": {
+  "qid": "Q956",
+  "label": "Beijing",
+  "pop": 21893095
+ },
+ "Shanghai": {
+  "qid": "Q8686",
+  "label": "Shanghai",
+  "pop": 24870895
+ },
+ "Guangzhou": {
+  "qid": "Q16572",
+  "label": "Guangzhou",
+  "pop": 18676605
+ },
+ "Shenzhen": {
+  "qid": "Q15174",
+  "label": "Shenzhen",
+  "pop": 17494398
+ },
+ "Chengdu": {
+  "qid": "Q30002",
+  "label": "Chengdu",
+  "pop": 20937757
+ },
+ "Chongqing": {
+  "qid": "Q11725",
+  "label": "Chongqing",
+  "pop": 32054159
+ },
+ "Hangzhou": {
+  "qid": "Q4970",
+  "label": "Hangzhou",
+  "pop": 11936010
+ },
+ "Xian": {
+  "qid": "Q5826",
+  "label": "Xi'an",
+  "pop": 12952907
+ },
+ "Hong Kong": {
+  "qid": "Q8646",
+  "label": "Hong Kong",
+  "pop": 7413070
+ },
+ "Macau": {
+  "qid": "Q14773",
+  "label": "Macau",
+  "pop": 682100
+ },
+ "Singapore": {
+  "qid": "Q334",
+  "label": "Singapore",
+  "pop": 5866139
+ },
+ "Bangkok": {
+  "qid": "Q1861",
+  "label": "Bangkok",
+  "pop": 5676648
+ },
+ "Chiang Mai": {
+  "qid": "Q52028",
+  "label": "Chiang Mai",
+  "pop": 0,
+  "pinned": true
+ },
+ "Phuket": {
+  "qid": "Q182565",
+  "label": "Phuket",
+  "pop": 418785
+ },
+ "Pattaya": {
+  "qid": "Q170919",
+  "label": "Pattaya",
+  "pop": 119532
+ },
+ "Kuala Lumpur": {
+  "qid": "Q1865",
+  "label": "Kuala Lumpur",
+  "pop": 9000280
+ },
+ "Penang": {
+  "qid": "Q188096",
+  "label": "Penang",
+  "pop": 1740400
+ },
+ "Langkawi": {
+  "qid": "Q273303",
+  "label": "Langkawi",
+  "pop": 0,
+  "pinned": true
+ },
+ "Jakarta": {
+  "qid": "Q3630",
+  "label": "Jakarta",
+  "pop": 11135191
+ },
+ "Bali": {
+  "qid": "Q3125978",
+  "label": "Bali",
+  "pop": 4362700
+ },
+ "Yogyakarta": {
+  "qid": "Q7568",
+  "label": "Yogyakarta",
+  "pop": 0,
+  "pinned": true
+ },
+ "Surabaya": {
+  "qid": "Q11462",
+  "label": "Surabaya",
+  "pop": 3009286
+ },
+ "Lombok": {
+  "qid": "Q7564",
+  "label": "Lombok",
+  "pop": 0,
+  "pinned": true
+ },
+ "Manila": {
+  "qid": "Q1461",
+  "label": "Manila",
+  "pop": 1902590
+ },
+ "Cebu": {
+  "qid": "Q6447129",
+  "label": "Cebu",
+  "pop": 4632359
+ },
+ "Boracay": {
+  "qid": "Q855235",
+  "label": "Boracay",
+  "pop": 37802
+ },
+ "Ho Chi Minh City": {
+  "qid": "Q1854",
+  "label": "Ho Chi Minh City",
+  "pop": 14002598
+ },
+ "Hanoi": {
+  "qid": "Q1858",
+  "label": "Hanoi",
+  "pop": 8717600
+ },
+ "Da Nang": {
+  "qid": "Q25282",
+  "label": "Da Nang",
+  "pop": 2819900
+ },
+ "Hoi An": {
+  "qid": "Q36160",
+  "label": "Hội An",
+  "pop": 121716
+ },
+ "Phnom Penh": {
+  "qid": "Q1850",
+  "label": "Phnom Penh",
+  "pop": 2129371
+ },
+ "Siem Reap": {
+  "qid": "Q11711",
+  "label": "Siem Reap",
+  "pop": 147866
+ },
+ "Vientiane": {
+  "qid": "Q9326",
+  "label": "Vientiane",
+  "pop": 948487
+ },
+ "Yangon": {
+  "qid": "Q37995",
+  "label": "Yangon",
+  "pop": 6874000
+ },
+ "Naypyidaw": {
+  "qid": "Q37400",
+  "label": "Naypyidaw",
+  "pop": 1160242
+ },
+ "Dhaka": {
+  "qid": "Q1354",
+  "label": "Dhaka",
+  "pop": 16800000
+ },
+ "Colombo": {
+  "qid": "Q35381",
+  "label": "Colombo",
+  "pop": 647557
+ },
+ "Kathmandu": {
+  "qid": "Q3037",
+  "label": "Kathmandu",
+  "pop": 845767
+ },
+ "Pokhara": {
+  "qid": "Q6640",
+  "label": "Pokhara",
+  "pop": 353841
+ },
+ "Thimphu": {
+  "qid": "Q9270",
+  "label": "Thimphu",
+  "pop": 114551
+ },
+ "Karachi": {
+  "qid": "Q8660",
+  "label": "Karachi",
+  "pop": 14910352
+ },
+ "Lahore": {
+  "qid": "Q11739",
+  "label": "Lahore",
+  "pop": 11126285
+ },
+ "Islamabad": {
+  "qid": "Q1362",
+  "label": "Islamabad",
+  "pop": 1014825
+ },
+ "Mumbai": {
+  "qid": "Q1156",
+  "label": "Mumbai",
+  "pop": 15414288
+ },
+ "Delhi": {
+  "qid": "Q1353",
+  "label": "Delhi",
+  "pop": 26495000
+ },
+ "Bengaluru": {
+  "qid": "Q1355",
+  "label": "Bengaluru",
+  "pop": 12327000
+ },
+ "Hyderabad": {
+  "qid": "Q1361",
+  "label": "Hyderabad",
+  "pop": 9191000
+ },
+ "Chennai": {
+  "qid": "Q1352",
+  "label": "Chennai",
+  "pop": 6599000
+ },
+ "Kolkata": {
+  "qid": "Q1348",
+  "label": "Kolkata",
+  "pop": 4496694
+ },
+ "Jaipur": {
+  "qid": "Q66485",
+  "label": "Jaipur",
+  "pop": 3073350
+ },
+ "Agra": {
+  "qid": "Q42941",
+  "label": "Agra",
+  "pop": 1585705
+ },
+ "Varanasi": {
+  "qid": "Q79980",
+  "label": "Varanasi",
+  "pop": 1198491
+ },
+ "Goa": {
+  "qid": "Q1171",
+  "label": "Goa",
+  "pop": 1458545
+ },
+ "Kochi": {
+  "qid": "Q1800",
+  "label": "Kochi",
+  "pop": 677381
+ },
+ "Dubai": {
+  "qid": "Q612",
+  "label": "Dubai",
+  "pop": 3944751
+ },
+ "Abu Dhabi": {
+  "qid": "Q1519",
+  "label": "Abu Dhabi",
+  "pop": 1570000
+ },
+ "Sharjah": {
+  "qid": "Q289693",
+  "label": "Sharjah",
+  "pop": 1247749
+ },
+ "Doha": {
+  "qid": "Q3861",
+  "label": "Doha",
+  "pop": 1186023
+ },
+ "Riyadh": {
+  "qid": "Q3692",
+  "label": "Riyadh",
+  "pop": 7009100
+ },
+ "Jeddah": {
+  "qid": "Q374365",
+  "label": "Jeddah",
+  "pop": 4697000
+ },
+ "Mecca": {
+  "qid": "Q5806",
+  "label": "Mecca",
+  "pop": 2427924
+ },
+ "Medina": {
+  "qid": "Q35484",
+  "label": "Medina",
+  "pop": 1411599
+ },
+ "Kuwait City": {
+  "qid": "Q35178",
+  "label": "Kuwait City",
+  "pop": 2989000
+ },
+ "Manama": {
+  "qid": "Q3882",
+  "label": "Manama",
+  "pop": 297502
+ },
+ "Muscat": {
+  "qid": "Q3826",
+  "label": "Muscat",
+  "pop": 1421409
+ },
+ "Amman": {
+  "qid": "Q3805",
+  "label": "Amman",
+  "pop": 4007526
+ },
+ "Petra": {
+  "qid": "Q5788",
+  "label": "Petra",
+  "pop": 0
+ },
+ "Beirut": {
+  "qid": "Q3820",
+  "label": "Beirut",
+  "pop": 2421354
+ },
+ "Tel Aviv": {
+  "qid": "Q33935",
+  "label": "Tel Aviv",
+  "pop": 467875
+ },
+ "Jerusalem": {
+  "qid": "Q1218",
+  "label": "Jerusalem",
+  "pop": 1050151
+ },
+ "Tehran": {
+  "qid": "Q3616",
+  "label": "Tehran",
+  "pop": 8693706
+ },
+ "Isfahan": {
+  "qid": "Q42053",
+  "label": "Isfahan",
+  "pop": 1961260
+ },
+ "Taipei": {
+  "qid": "Q1867",
+  "label": "Taipei",
+  "pop": 2442991
+ },
+ "Kaohsiung": {
+  "qid": "Q181557",
+  "label": "Kaohsiung",
+  "pop": 2733964
+ },
+ "Ulaanbaatar": {
+  "qid": "Q23430",
+  "label": "Ulaanbaatar",
+  "pop": 1396288
+ },
+ "Almaty": {
+  "qid": "Q35493",
+  "label": "Almaty",
+  "pop": 2228675
+ },
+ "Nur-Sultan": {
+  "qid": "Q1520",
+  "label": "Nur-Sultan",
+  "pop": 0,
+  "pinned": true
+ },
+ "Tashkent": {
+  "qid": "Q269",
+  "label": "Tashkent",
+  "pop": 2956384
+ },
+ "Samarkand": {
+  "qid": "Q5753",
+  "label": "Samarkand",
+  "pop": 546303
+ },
+ "Bishkek": {
+  "qid": "Q9361",
+  "label": "Bishkek",
+  "pop": 1191000
+ },
+ "Maldives Male": {
+  "qid": "Q9347",
+  "label": "Malé",
+  "pop": 133019
+ },
+ "New York": {
+  "qid": "Q60",
+  "label": "New York",
+  "pop": 0,
+  "pinned": true
+ },
+ "Los Angeles": {
+  "qid": "Q65",
+  "label": "Los Angeles",
+  "pop": 3898747
+ },
+ "Chicago": {
+  "qid": "Q1297",
+  "label": "Chicago",
+  "pop": 2746388
+ },
+ "Houston": {
+  "qid": "Q16555",
+  "label": "Houston",
+  "pop": 2304580
+ },
+ "Phoenix": {
+  "qid": "Q16556",
+  "label": "Phoenix",
+  "pop": 1608139
+ },
+ "Philadelphia": {
+  "qid": "Q1345",
+  "label": "Philadelphia",
+  "pop": 1603797
+ },
+ "San Antonio": {
+  "qid": "Q975",
+  "label": "San Antonio",
+  "pop": 1434625
+ },
+ "San Diego": {
+  "qid": "Q16552",
+  "label": "San Diego",
+  "pop": 1386932
+ },
+ "Dallas": {
+  "qid": "Q16557",
+  "label": "Dallas",
+  "pop": 1304379
+ },
+ "San Jose": {
+  "qid": "Q16553",
+  "label": "San Jose",
+  "pop": 1013240
+ },
+ "Austin": {
+  "qid": "Q16559",
+  "label": "Austin",
+  "pop": 961855
+ },
+ "Jacksonville": {
+  "qid": "Q16568",
+  "label": "Jacksonville",
+  "pop": 949611
+ },
+ "San Francisco": {
+  "qid": "Q62",
+  "label": "San Francisco",
+  "pop": 873965
+ },
+ "Columbus": {
+  "qid": "Q16567",
+  "label": "Columbus",
+  "pop": 905748
+ },
+ "Indianapolis": {
+  "qid": "Q6346",
+  "label": "Indianapolis",
+  "pop": 887642
+ },
+ "Seattle": {
+  "qid": "Q5083",
+  "label": "Seattle",
+  "pop": 737015
+ },
+ "Denver": {
+  "qid": "Q16554",
+  "label": "Denver",
+  "pop": 715522
+ },
+ "Nashville": {
+  "qid": "Q23197",
+  "label": "Nashville",
+  "pop": 689447
+ },
+ "Oklahoma City": {
+  "qid": "Q34863",
+  "label": "Oklahoma City",
+  "pop": 681054
+ },
+ "El Paso": {
+  "qid": "Q16562",
+  "label": "El Paso",
+  "pop": 678815
+ },
+ "Boston": {
+  "qid": "Q100",
+  "label": "Boston",
+  "pop": 675647
+ },
+ "Portland": {
+  "qid": "Q6106",
+  "label": "Portland",
+  "pop": 652503
+ },
+ "Las Vegas": {
+  "qid": "Q23768",
+  "label": "Las Vegas",
+  "pop": 641903
+ },
+ "Miami": {
+  "qid": "Q8652",
+  "label": "Miami",
+  "pop": 442241
+ },
+ "Atlanta": {
+  "qid": "Q23556",
+  "label": "Atlanta",
+  "pop": 498715
+ },
+ "Minneapolis": {
+  "qid": "Q36091",
+  "label": "Minneapolis",
+  "pop": 429954
+ },
+ "New Orleans": {
+  "qid": "Q34404",
+  "label": "New Orleans",
+  "pop": 383997
+ },
+ "Tampa": {
+  "qid": "Q49255",
+  "label": "Tampa",
+  "pop": 384959
+ },
+ "Orlando": {
+  "qid": "Q49233",
+  "label": "Orlando",
+  "pop": 334854
+ },
+ "Honolulu": {
+  "qid": "Q18094",
+  "label": "Honolulu",
+  "pop": 350964
+ },
+ "Toronto": {
+  "qid": "Q172",
+  "label": "Toronto",
+  "pop": 2794356
+ },
+ "Montreal": {
+  "qid": "Q340",
+  "label": "Montreal",
+  "pop": 1895211
+ },
+ "Vancouver": {
+  "qid": "Q24639",
+  "label": "Vancouver",
+  "pop": 662248
+ },
+ "Calgary": {
+  "qid": "Q36312",
+  "label": "Calgary",
+  "pop": 1306784
+ },
+ "Ottawa": {
+  "qid": "Q1930",
+  "label": "Ottawa",
+  "pop": 1017449
+ },
+ "Edmonton": {
+  "qid": "Q2096",
+  "label": "Edmonton",
+  "pop": 1010899
+ },
+ "Quebec City": {
+  "qid": "Q2145",
+  "label": "Quebec City",
+  "pop": 574482
+ },
+ "Whistler": {
+  "qid": "Q203122",
+  "label": "Whistler",
+  "pop": 13982
+ },
+ "Mexico City": {
+  "qid": "Q1489",
+  "label": "Mexico City",
+  "pop": 9209944
+ },
+ "Guadalajara": {
+  "qid": "Q9022",
+  "label": "Guadalajara",
+  "pop": 1385621
+ },
+ "Monterrey": {
+  "qid": "Q81033",
+  "label": "Monterrey",
+  "pop": 1142952
+ },
+ "Cancun": {
+  "qid": "Q8969",
+  "label": "Cancún",
+  "pop": 888797
+ },
+ "Tijuana": {
+  "qid": "Q124739",
+  "label": "Tijuana",
+  "pop": 1964788
+ },
+ "Playa del Carmen": {
+  "qid": "Q989988",
+  "label": "Playa del Carmen",
+  "pop": 304942
+ },
+ "Havana": {
+  "qid": "Q1563",
+  "label": "Havana",
+  "pop": 2492618
+ },
+ "Bogota": {
+  "qid": "Q2841",
+  "label": "Bogotá",
+  "pop": 8034649
+ },
+ "Medellin": {
+  "qid": "Q48278",
+  "label": "Medellín",
+  "pop": 2529403
+ },
+ "Cartagena": {
+  "qid": "Q657461",
+  "label": "Cartagena",
+  "pop": 914552
+ },
+ "Lima": {
+  "qid": "Q2868",
+  "label": "Lima",
+  "pop": 0,
+  "pinned": true
+ },
+ "Cusco": {
+  "qid": "Q5582862",
+  "label": "Cusco",
+  "pop": 428450
+ },
+ "Machu Picchu": {
+  "qid": "Q676203",
+  "label": "Machu Picchu",
+  "pop": 0
+ },
+ "Santiago": {
+  "qid": "Q2887",
+  "label": "Santiago",
+  "pop": 6257516
+ },
+ "Buenos Aires": {
+  "qid": "Q1486",
+  "label": "Buenos Aires",
+  "pop": 3121707
+ },
+ "Bariloche": {
+  "qid": "Q47772",
+  "label": "Bariloche",
+  "pop": 0,
+  "pinned": true
+ },
+ "Mendoza": {
+  "qid": "Q44237",
+  "label": "Mendoza",
+  "pop": 127160
+ },
+ "Sao Paulo": {
+  "qid": "Q174",
+  "label": "Sao Paulo",
+  "pop": 0,
+  "pinned": true
+ },
+ "Rio de Janeiro": {
+  "qid": "Q8678",
+  "label": "Rio de Janeiro",
+  "pop": 0,
+  "pinned": true
+ },
+ "Brasilia": {
+  "qid": "Q2844",
+  "label": "Brasília",
+  "pop": 2996899
+ },
+ "Salvador": {
+  "qid": "Q36947",
+  "label": "Salvador",
+  "pop": 2417678
+ },
+ "Florianopolis": {
+  "qid": "Q132997",
+  "label": "Florianópolis",
+  "pop": 587486
+ },
+ "Cartagena de Indias": {
+  "qid": "Q657461",
+  "label": "Cartagena",
+  "pop": 914552
+ },
+ "Quito": {
+  "qid": "Q2900",
+  "label": "Quito",
+  "pop": 1763275
+ },
+ "Galapagos": {
+  "qid": "Q475038",
+  "label": "Galápagos Province",
+  "pop": 28583
+ },
+ "Montevideo": {
+  "qid": "Q1335",
+  "label": "Montevideo",
+  "pop": 1302954
+ },
+ "Asuncion": {
+  "qid": "Q2933",
+  "label": "Asunción",
+  "pop": 462241
+ },
+ "La Paz": {
+  "qid": "Q1491",
+  "label": "La Paz",
+  "pop": 755732
+ },
+ "Caracas": {
+  "qid": "Q1533",
+  "label": "Caracas",
+  "pop": 2245744
+ },
+ "Panama City": {
+  "qid": "Q3306",
+  "label": "Panama City",
+  "pop": 1540000
+ },
+ "San Jose CR": {
+  "qid": "Q3070",
+  "label": "San José",
+  "pop": 335007
+ },
+ "Guatemala City": {
+  "qid": "Q1555",
+  "label": "Guatemala City",
+  "pop": 994938
+ },
+ "Managua": {
+  "qid": "Q3274",
+  "label": "Managua",
+  "pop": 937489
+ },
+ "Tegucigalpa": {
+  "qid": "Q3238",
+  "label": "Tegucigalpa",
+  "pop": 1055729
+ },
+ "San Salvador": {
+  "qid": "Q3110",
+  "label": "San Salvador",
+  "pop": 330543
+ },
+ "Port-au-Prince": {
+  "qid": "Q34261",
+  "label": "Port-au-Prince",
+  "pop": 987310
+ },
+ "Santo Domingo": {
+  "qid": "Q34820",
+  "label": "Santo Domingo",
+  "pop": 2201941
+ },
+ "San Juan": {
+  "qid": "Q41211",
+  "label": "San Juan",
+  "pop": 342259
+ },
+ "Nassau": {
+  "qid": "Q2467",
+  "label": "Nassau",
+  "pop": 227940
+ },
+ "Punta Cana": {
+  "qid": "Q1568095",
+  "label": "Punta Cana",
+  "pop": 138919
+ },
+ "Kingston": {
+  "qid": "Q34692",
+  "label": "Kingston",
+  "pop": 937700
+ },
+ "Bridgetown": {
+  "qid": "Q36168",
+  "label": "Bridgetown",
+  "pop": 98511
+ },
+ "Cairo": {
+  "qid": "Q85",
+  "label": "Cairo",
+  "pop": 9801536
+ },
+ "Alexandria": {
+  "qid": "Q87",
+  "label": "Alexandria",
+  "pop": 5362517
+ },
+ "Luxor": {
+  "qid": "Q130514",
+  "label": "Luxor",
+  "pop": 202232
+ },
+ "Sharm el-Sheikh": {
+  "qid": "Q644",
+  "label": "Sharm el-Sheikh",
+  "pop": 73000
+ },
+ "Hurghada": {
+  "qid": "Q187284",
+  "label": "Hurghada",
+  "pop": 214247
+ },
+ "Lagos": {
+  "qid": "Q8673",
+  "label": "Lagos",
+  "pop": 15070000
+ },
+ "Abuja": {
+  "qid": "Q3787",
+  "label": "Abuja",
+  "pop": 1693400
+ },
+ "Nairobi": {
+  "qid": "Q3870",
+  "label": "Nairobi",
+  "pop": 5545000
+ },
+ "Mombasa": {
+  "qid": "Q225641",
+  "label": "Mombasa",
+  "pop": 1208333
+ },
+ "Dar es Salaam": {
+  "qid": "Q1960",
+  "label": "Dar es Salaam",
+  "pop": 4715000
+ },
+ "Zanzibar": {
+  "qid": "Q706541",
+  "label": "Zanzibar Archipelago",
+  "pop": 1889773
+ },
+ "Kilimanjaro": {
+  "qid": "Q6406944",
+  "label": "Kilimanjaro",
+  "pop": 8752
+ },
+ "Johannesburg": {
+  "qid": "Q34647",
+  "label": "Johannesburg",
+  "pop": 4803262
+ },
+ "Cape Town": {
+  "qid": "Q5465",
+  "label": "Cape Town",
+  "pop": 3776313
+ },
+ "Durban": {
+  "qid": "Q5468",
+  "label": "Durban",
+  "pop": 595061
+ },
+ "Pretoria": {
+  "qid": "Q3926",
+  "label": "Pretoria",
+  "pop": 741651
+ },
+ "Accra": {
+  "qid": "Q3761",
+  "label": "Accra",
+  "pop": 1782150
+ },
+ "Dakar": {
+  "qid": "Q3718",
+  "label": "Dakar",
+  "pop": 0,
+  "pinned": true
+ },
+ "Abidjan": {
+  "qid": "Q1515",
+  "label": "Abidjan",
+  "pop": 5616633
+ },
+ "Addis Ababa": {
+  "qid": "Q3624",
+  "label": "Addis Ababa",
+  "pop": 5704000
+ },
+ "Casablanca": {
+  "qid": "Q7903",
+  "label": "Casablanca",
+  "pop": 3215935
+ },
+ "Marrakech": {
+  "qid": "Q101625",
+  "label": "Marrakech",
+  "pop": 1002697
+ },
+ "Fez": {
+  "qid": "Q80985",
+  "label": "Fez",
+  "pop": 1167842
+ },
+ "Rabat": {
+  "qid": "Q3551",
+  "label": "Rabat",
+  "pop": 515619
+ },
+ "Tunis": {
+  "qid": "Q3572",
+  "label": "Tunis",
+  "pop": 602560
+ },
+ "Algiers": {
+  "qid": "Q3561",
+  "label": "Algiers",
+  "pop": 2364230
+ },
+ "Tripoli": {
+  "qid": "Q3579",
+  "label": "Tripoli",
+  "pop": 1293016
+ },
+ "Kampala": {
+  "qid": "Q3894",
+  "label": "Kampala",
+  "pop": 1680600
+ },
+ "Kigali": {
+  "qid": "Q3859",
+  "label": "Kigali",
+  "pop": 1745555
+ },
+ "Luanda": {
+  "qid": "Q3897",
+  "label": "Luanda",
+  "pop": 2487444
+ },
+ "Maputo": {
+  "qid": "Q3889",
+  "label": "Maputo",
+  "pop": 1133200
+ },
+ "Harare": {
+  "qid": "Q3921",
+  "label": "Harare",
+  "pop": 2150000
+ },
+ "Lusaka": {
+  "qid": "Q3881",
+  "label": "Lusaka",
+  "pop": 2467563
+ },
+ "Gaborone": {
+  "qid": "Q3919",
+  "label": "Gaborone",
+  "pop": 235884
+ },
+ "Windhoek": {
+  "qid": "Q3935",
+  "label": "Windhoek",
+  "pop": 486169
+ },
+ "Antananarivo": {
+  "qid": "Q3915",
+  "label": "Antananarivo",
+  "pop": 1275207
+ },
+ "Port Louis": {
+  "qid": "Q3929",
+  "label": "Port Louis",
+  "pop": 149194
+ },
+ "Seychelles Victoria": {
+  "qid": "Q3940",
+  "label": "Victoria",
+  "pop": 24701
+ },
+ "Djibouti City": {
+  "qid": "Q3604",
+  "label": "Djibouti",
+  "pop": 603900
+ },
+ "Khartoum": {
+  "qid": "Q1963",
+  "label": "Khartoum",
+  "pop": 0,
+  "pinned": true
+ },
+ "Bamako": {
+  "qid": "Q3703",
+  "label": "Bamako",
+  "pop": 4227569
+ },
+ "Freetown": {
+  "qid": "Q3780",
+  "label": "Freetown",
+  "pop": 951000
+ },
+ "Conakry": {
+  "qid": "Q3733",
+  "label": "Conakry",
+  "pop": 1667864
+ },
+ "Yaounde": {
+  "qid": "Q3808",
+  "label": "Yaoundé",
+  "pop": 2440462
+ },
+ "Douala": {
+  "qid": "Q132830",
+  "label": "Douala",
+  "pop": 2768436
+ },
+ "Ouagadougou": {
+  "qid": "Q3777",
+  "label": "Ouagadougou",
+  "pop": 2453496
+ },
+ "Lome": {
+  "qid": "Q3792",
+  "label": "Lomé",
+  "pop": 2188376
+ },
+ "Cotonou": {
+  "qid": "Q43595",
+  "label": "Cotonou",
+  "pop": 780000
+ },
+ "Libreville": {
+  "qid": "Q3825",
+  "label": "Libreville",
+  "pop": 899000
+ },
+ "Brazzaville": {
+  "qid": "Q3844",
+  "label": "Brazzaville",
+  "pop": 2145783
+ },
+ "Sydney": {
+  "qid": "Q3130",
+  "label": "Sydney",
+  "pop": 5450496
+ },
+ "Melbourne": {
+  "qid": "Q3141",
+  "label": "Melbourne",
+  "pop": 5350705
+ },
+ "Brisbane": {
+  "qid": "Q34932",
+  "label": "Brisbane",
+  "pop": 2706966
+ },
+ "Perth": {
+  "qid": "Q3183",
+  "label": "Perth",
+  "pop": 2141834
+ },
+ "Adelaide": {
+  "qid": "Q5112",
+  "label": "Adelaide",
+  "pop": 1387290
+ },
+ "Gold Coast": {
+  "qid": "Q140075",
+  "label": "Gold Coast",
+  "pop": 607665
+ },
+ "Cairns": {
+  "qid": "Q189133",
+  "label": "Cairns",
+  "pop": 146778
+ },
+ "Darwin": {
+  "qid": "Q11568",
+  "label": "Darwin",
+  "pop": 139902
+ },
+ "Uluru": {
+  "qid": "Q33910",
+  "label": "Uluru",
+  "pop": 0
+ },
+ "Great Barrier Reef": {
+  "qid": "Q7343",
+  "label": "Great Barrier Reef",
+  "pop": 0
+ },
+ "Auckland": {
+  "qid": "Q37100",
+  "label": "Auckland",
+  "pop": 1470100
+ },
+ "Wellington": {
+  "qid": "Q23661",
+  "label": "Wellington",
+  "pop": 216200
+ },
+ "Christchurch": {
+  "qid": "Q79990",
+  "label": "Christchurch",
+  "pop": 383200
+ },
+ "Queenstown": {
+  "qid": "Q613602",
+  "label": "Queenstown",
+  "pop": 29000
+ },
+ "Rotorua": {
+  "qid": "Q208948",
+  "label": "Rotorua",
+  "pop": 58500
+ },
+ "Suva": {
+  "qid": "Q38807",
+  "label": "Suva",
+  "pop": 88271
+ },
+ "Nadi": {
+  "qid": "Q619443",
+  "label": "Nadi",
+  "pop": 71048
+ },
+ "Bora Bora": {
+  "qid": "Q183113",
+  "label": "Bora Bora",
+  "pop": 10605
+ },
+ "Papeete": {
+  "qid": "Q130800",
+  "label": "Papeete",
+  "pop": 26654
+ },
+ "Port Vila": {
+  "qid": "Q37806",
+  "label": "Port Vila",
+  "pop": 49034
+ },
+ "Apia": {
+  "qid": "Q36260",
+  "label": "Apia",
+  "pop": 37708
+ },
+ "Nuku'alofa": {
+  "qid": "Q38834",
+  "label": "Nukuʻalofa",
+  "pop": 23221
+ },
+ "Port Moresby": {
+  "qid": "Q36526",
+  "label": "Port Moresby",
+  "pop": 317374
+ },
+ "Rochester": {
+  "qid": "Q49218",
+  "label": "Rochester",
+  "pop": 211328
+ },
+ "Cleveland": {
+  "qid": "Q37320",
+  "label": "Cleveland",
+  "pop": 372624
+ },
+ "Baltimore": {
+  "qid": "Q5092",
+  "label": "Baltimore",
+  "pop": 585708
+ },
+ "Bangalore": {
+  "qid": "Q1355",
+  "label": "Bengaluru",
+  "pop": 12327000
+ },
+ "Vellore": {
+  "qid": "Q300577",
+  "label": "Vellore",
+  "pop": 484690
+ },
+ "Bumrungrad": {
+  "qid": "Q3246596",
+  "label": "Bumrungrad Hospital",
+  "pop": 0
+ },
+ "Brno": {
+  "qid": "Q14960",
+  "label": "Brno",
+  "pop": 402739
+ },
+ "Wiesbaden": {
+  "qid": "Q1721",
+  "label": "Wiesbaden",
+  "pop": 288584
+ },
+ "Baden-Baden": {
+  "qid": "Q4100",
+  "label": "Baden-Baden",
+  "pop": 56952
+ },
+ "Kuala Lumpur Medical": {
+  "qid": "Q1865",
+  "label": "Kuala Lumpur",
+  "pop": 9000280
+ },
+ "Taipei Medical": {
+  "qid": "Q1867",
+  "label": "Taipei Medical",
+  "pop": 0,
+  "pinned": true
+ },
+ "Seoul Medical": {
+  "qid": "Q8684",
+  "label": "Seoul Medical",
+  "pop": 0,
+  "pinned": true
+ },
+ "Budapest Medical": {
+  "qid": "Q1781",
+  "label": "Budapest",
+  "pop": 1675777
+ },
+ "Lodz": {
+  "qid": "Q580",
+  "label": "Lodz",
+  "pop": 0,
+  "pinned": true
+ },
+ "Gdynia": {
+  "qid": "Q385",
+  "label": "Gdynia",
+  "pop": 245222
+ },
+ "Nuremberg": {
+  "qid": "Q2090",
+  "label": "Nuremberg",
+  "pop": 531159
+ },
+ "Dresden": {
+  "qid": "Q1731",
+  "label": "Dresden",
+  "pop": 562764
+ },
+ "Leipzig": {
+  "qid": "Q2079",
+  "label": "Leipzig",
+  "pop": 615932
+ },
+ "Dortmund": {
+  "qid": "Q1295",
+  "label": "Dortmund",
+  "pop": 600880
+ },
+ "Nantes": {
+  "qid": "Q12191",
+  "label": "Nantes",
+  "pop": 327734
+ },
+ "Toulouse": {
+  "qid": "Q7880",
+  "label": "Toulouse",
+  "pop": 514819
+ },
+ "Montpellier": {
+  "qid": "Q6441",
+  "label": "Montpellier",
+  "pop": 310240
+ },
+ "Poznan": {
+  "qid": "Q268",
+  "label": "Poznan",
+  "pop": 0,
+  "pinned": true
+ },
+ "Catania": {
+  "qid": "Q1903",
+  "label": "Catania",
+  "pop": 296349
+ },
+ "Bologna": {
+  "qid": "Q1891",
+  "label": "Bologna",
+  "pop": 391806
+ },
+ "Bari": {
+  "qid": "Q3519",
+  "label": "Bari",
+  "pop": 315985
+ },
+ "Genoa": {
+  "qid": "Q1449",
+  "label": "Genoa",
+  "pop": 567362
+ },
+ "Verona": {
+  "qid": "Q2028",
+  "label": "Verona",
+  "pop": 255335
+ },
+ "Pisa": {
+  "qid": "Q13375",
+  "label": "Pisa",
+  "pop": 90677
+ },
+ "Algarve": {
+  "qid": "Q26831",
+  "label": "Algarve",
+  "pop": 451005
+ },
+ "Funchal": {
+  "qid": "Q25444",
+  "label": "Funchal",
+  "pop": 113443
+ },
+ "Ponta Delgada": {
+  "qid": "Q208149",
+  "label": "Ponta Delgada",
+  "pop": 71695
+ },
+ "Eindhoven": {
+  "qid": "Q9832",
+  "label": "Eindhoven",
+  "pop": 243730
+ },
+ "Cork": {
+  "qid": "Q36647",
+  "label": "Cork",
+  "pop": 222333
+ },
+ "Galway": {
+  "qid": "Q129610",
+  "label": "Galway",
+  "pop": 83456
+ },
+ "Bergen": {
+  "qid": "Q26793",
+  "label": "Bergen",
+  "pop": 291189
+ },
+ "Trondheim": {
+  "qid": "Q25804",
+  "label": "Trondheim",
+  "pop": 198777
+ },
+ "Gothenburg": {
+  "qid": "Q25287",
+  "label": "Gothenburg",
+  "pop": 674529
+ },
+ "Malmo": {
+  "qid": "Q2211",
+  "label": "Malmö",
+  "pop": 339316
+ },
+ "Turku": {
+  "qid": "Q38511",
+  "label": "Turku",
+  "pop": 209633
+ },
+ "Tampere": {
+  "qid": "Q40840",
+  "label": "Tampere",
+  "pop": 255333
+ },
+ "Oulu": {
+  "qid": "Q47048",
+  "label": "Oulu",
+  "pop": 217469
+ },
+ "Rovaniemi": {
+  "qid": "Q103717",
+  "label": "Rovaniemi",
+  "pop": 65329
+ },
+ "Nanjing": {
+  "qid": "Q16666",
+  "label": "Nanjing",
+  "pop": 9314685
+ },
+ "Tianjin": {
+  "qid": "Q11736",
+  "label": "Tianjin",
+  "pop": 13866009
+ },
+ "Wuhan": {
+  "qid": "Q11746",
+  "label": "Wuhan",
+  "pop": 12326518
+ },
+ "Qingdao": {
+  "qid": "Q170322",
+  "label": "Qingdao",
+  "pop": 10071722
+ },
+ "Pattaya Beach": {
+  "qid": "Q49321024",
+  "label": "Pattaya Beach",
+  "pop": 0
+ },
+ "Koh Samui": {
+  "qid": "Q270375",
+  "label": "Ko Samui",
+  "pop": 62500
+ },
+ "Nha Trang": {
+  "qid": "Q19491",
+  "label": "Nha Trang",
+  "pop": 392279
+ },
+ "Luang Prabang": {
+  "qid": "Q190165",
+  "label": "Luang Prabang",
+  "pop": 53792
+ },
+ "Mandalay": {
+  "qid": "Q185518",
+  "label": "Mandalay",
+  "pop": 1225546
+ },
+ "Bagan": {
+  "qid": "Q29317",
+  "label": "Bagan",
+  "pop": 22000
+ },
+ "Portland Oregon": {
+  "qid": "Q6106",
+  "label": "Portland Oregon",
+  "pop": 0,
+  "pinned": true
+ },
+ "Salt Lake City": {
+  "qid": "Q23337",
+  "label": "Salt Lake City",
+  "pop": 218428
+ },
+ "Tucson": {
+  "qid": "Q18575",
+  "label": "Tucson",
+  "pop": 542629
+ },
+ "Albuquerque": {
+  "qid": "Q34804",
+  "label": "Albuquerque",
+  "pop": 564559
+ },
+ "Charlotte": {
+  "qid": "Q16565",
+  "label": "Charlotte",
+  "pop": 964784
+ },
+ "Raleigh": {
+  "qid": "Q41087",
+  "label": "Raleigh",
+  "pop": 506306
+ },
+ "Richmond": {
+  "qid": "Q43421",
+  "label": "Richmond",
+  "pop": 226610
+ },
+ "Providence": {
+  "qid": "Q18383",
+  "label": "Providence",
+  "pop": 190934
+ },
+ "Hartford": {
+  "qid": "Q33486",
+  "label": "Hartford",
+  "pop": 121054
+ },
+ "Buffalo": {
+  "qid": "Q40435",
+  "label": "Buffalo",
+  "pop": 278349
+ },
+ "Cali": {
+  "qid": "Q51103",
+  "label": "Cali",
+  "pop": 2471474
+ },
+ "Barranquilla": {
+  "qid": "Q62823",
+  "label": "Barranquilla",
+  "pop": 1326588
+ },
+ "Recife": {
+  "qid": "Q48344",
+  "label": "Recife",
+  "pop": 1488920
+ },
+ "Porto Alegre": {
+  "qid": "Q40269",
+  "label": "Porto Alegre",
+  "pop": 1388794
+ },
+ "Manaus": {
+  "qid": "Q40236",
+  "label": "Manaus",
+  "pop": 2303732
+ },
+ "Fortaleza": {
+  "qid": "Q43463",
+  "label": "Fortaleza",
+  "pop": 2578483
+ },
+ "Belem": {
+  "qid": "Q12829733",
+  "label": "Belém",
+  "pop": 1303403
+ },
+ "Arequipa": {
+  "qid": "Q159273",
+  "label": "Arequipa",
+  "pop": 1008290
+ },
+ "Trujillo": {
+  "qid": "Q214173",
+  "label": "Trujillo",
+  "pop": 919899
+ },
+ "Maldives": {
+  "qid": "Q826",
+  "label": "Maldives",
+  "pop": 436330
+ }
+}

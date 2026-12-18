@@ -120,3 +120,31 @@ def test_vfr_signal_edge_cases(tp):
     from travelpurpose.diaspora import country_code
     missing = {c.country for c in tp.search_by_region("") if country_code(c.country) is None}
     assert not missing, missing
+
+
+def test_evidence_is_exposed_and_consistent(tp):
+    r = tp.classify("Geneva")
+    assert r.evidence["wikidata_qid"].startswith("Q")
+    assert r.evidence["intl_org_hq"] >= 2 and r.has_subcategory("DIPLOMATIC_HUB")
+    assert "wikidata" in r.data_source
+    assert tp.classify("Atlantis").evidence == {}
+
+
+def test_evidence_rules_hold_for_every_city(tp):
+    # every derived subcategory must be backed by its count
+    for c in tp.search_by_region(""):
+        e = c.evidence
+        if not e:
+            continue
+        if e["universities"] >= 20:
+            assert "EDUCATION" in c.tags, c.city
+        if e["max_airport_pax"] >= 40_000_000:
+            assert "TRANSIT" in c.tags, c.city
+        if e["unesco"] >= 1:
+            assert "CULTURAL" in c.tags, c.city
+
+
+def test_curated_primary_tag_unchanged_by_enrichment(tp):
+    assert tp.classify("Antalya").primary_tag == "LEISURE"
+    assert tp.classify("Frankfurt").primary_tag == "BUSINESS"
+    assert tp.classify("Medina").primary_tag == "RELIGIOUS"

@@ -31,6 +31,27 @@ SEARCH_AS = {
 }
 
 
+# verified by hand (wbgetentities label + P17 country) where search picks the wrong entity
+PINNED = {
+    "Krakow": "Q31487", "Poznan": "Q268", "Lodz": "Q580", "Taipei Medical": "Q1867",
+    "Seoul Medical": "Q8684", "Portland Oregon": "Q6106",
+    # search returned the state/province/village of the same name
+    "Salzburg": "Q34713",
+    "Chiang Mai": "Q52028",
+    "Yogyakarta": "Q7568",
+    "Lima": "Q2868",
+    "Sao Paulo": "Q174",
+    "Rio de Janeiro": "Q8678",
+    "Dakar": "Q3718",
+    "Khartoum": "Q1963",
+    "Nur-Sultan": "Q1520",
+    "Bariloche": "Q47772",
+    "Lombok": "Q7564",
+    "Langkawi": "Q273303",
+    "New York": "Q60",
+}
+
+
 def n(s: str) -> str:
     return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower().strip()
 
@@ -64,6 +85,8 @@ def main() -> None:
     cities = json.loads((ROOT / "world_cities.json").read_text())
     OUT.parent.mkdir(exist_ok=True)
     done = json.loads(OUT.read_text()) if OUT.exists() else {}
+    for name, qid in PINNED.items():
+        done[name] = {"qid": qid, "label": name, "pop": 0, "pinned": True}
     for i, c in enumerate(cities):
         if done.get(c["name"]):
             continue
